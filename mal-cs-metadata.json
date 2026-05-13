@@ -68,7 +68,7 @@
         "public": "r-------"
       },
       "shortName": "Travel outside country",
-      "description": "Determines if the case has traveled outside of the province within the last 12 months",
+      "description": "Travelled outside province in last 12 months",
       "formName": "Recent travel outside the country",
       "legendSets": [],
       "aggregationType": "NONE",
@@ -134,7 +134,7 @@
         "public": "r-------"
       },
       "shortName": "Date of previous diagnosis",
-      "description": "Optional. Use only if the patient can recall the exact date. Otherwise leave blank — the 60-day window flag (Confirmed malaria within last 60 days) captures the practical signal.",
+      "description": "Date of last confirmed malaria episode (optional)",
       "formName": "Date of previous diagnosis (optional, if known)",
       "legendSets": [],
       "aggregationType": "COUNT",
@@ -192,7 +192,7 @@
         "public": "r-------"
       },
       "shortName": "Household members",
-      "description": "Number of residents in the household as counted during case household investigation",
+      "description": "Residents in household",
       "formName": "Number of household members",
       "legendSets": [],
       "aggregationType": "SUM",
@@ -530,7 +530,7 @@
         "public": "r-------"
       },
       "shortName": "Travel inside last 30 days",
-      "description": "Identifies if the patient has traveled within the country in within 30 days symptom onset",
+      "description": "Travelled within country in 30 days before symptom onset",
       "formName": "Travel in the last month (within 30 days of symptom onset)",
       "legendSets": [],
       "aggregationType": "NONE",
@@ -548,7 +548,7 @@
       }
     },
     {
-      "name": "MAL-CS- Residents in household who slept under a net the previous night",
+      "name": "MAL-CS- Residents who slept under an insecticide-treated net",
       "created": "2024-11-19T08:16:14.315",
       "lastUpdated": "2024-11-19T08:16:14.315",
       "translations": [
@@ -590,9 +590,9 @@
         },
         "public": "r-------"
       },
-      "shortName": "Slept under net",
-      "description": "The number of residents within a household who slept under a net the previous night",
-      "formName": "Residents in household who slept under a net the previous night",
+      "shortName": "Slept under insecticide-treated net",
+      "description": "Residents who slept under an insecticide-treated net the previous night",
+      "formName": "Residents who slept under an insecticide-treated net the previous night",
       "legendSets": [],
       "aggregationType": "SUM",
       "valueType": "INTEGER",
@@ -751,7 +751,7 @@
       }
     },
     {
-      "name": "MAL-CS- Household members own net",
+      "name": "MAL-CS- Insecticide-treated nets in household",
       "created": "2024-11-19T08:16:14.316",
       "lastUpdated": "2024-11-19T08:16:14.316",
       "translations": [],
@@ -777,9 +777,9 @@
         },
         "public": "r-------"
       },
-      "shortName": "HH members own net",
-      "description": "The number of household members that own a bednet",
-      "formName": "Number of household members who own a bed net",
+      "shortName": "Insecticide-treated nets in HH",
+      "description": "Number of insecticide-treated nets in the household",
+      "formName": "Number of insecticide-treated nets in the household",
       "legendSets": [],
       "aggregationType": "SUM",
       "valueType": "INTEGER_ZERO_OR_POSITIVE",
@@ -826,7 +826,7 @@
         "public": "r-------"
       },
       "shortName": "Malaria history",
-      "description": "Yes if the patient had a confirmed malaria episode within the last 60 days. Replaces exact-date recall per Kenya CBS workshop §4.6 — the 60-day reference window is more operationally feasible than exact recall.",
+      "description": "Confirmed malaria episode in last 60 days",
       "formName": "Confirmed malaria within last 60 days?",
       "legendSets": [],
       "aggregationType": "COUNT",
@@ -1397,7 +1397,7 @@
         "public": "r-------"
       },
       "shortName": "Country name",
-      "description": "If the case has travelled internationally, indicates the country of travel in order to potentially indicate the origin of infection",
+      "description": "Country travelled to",
       "formName": "Country",
       "legendSets": [],
       "aggregationType": "NONE",
@@ -1453,7 +1453,7 @@
         "public": "r-------"
       },
       "shortName": "HH members malaria positive",
-      "description": "The number of household members that are identified as malaria positive during case household investigation",
+      "description": "Household members positive for malaria",
       "formName": "Number of household members testing positive",
       "legendSets": [],
       "aggregationType": "SUM",
@@ -2140,7 +2140,7 @@
         "public": "r-------"
       },
       "shortName": "HH members Malaria tested",
-      "description": "The number of household members tested for malaria as determined during case investigation",
+      "description": "Household members tested for malaria",
       "formName": "Household members tested for malaria",
       "legendSets": [],
       "aggregationType": "SUM",
@@ -2891,7 +2891,7 @@
         "public": "r-------"
       },
       "shortName": "Blood Transfusion < 3 months",
-      "description": "Determines if there was a blood transfusion within 3 months of the onset of symptoms",
+      "description": "Blood transfusion within 3 months of symptom onset",
       "formName": "Blood transfusion within past 3 months",
       "legendSets": [],
       "aggregationType": "COUNT",
@@ -3715,7 +3715,7 @@
       "id": "aDeCsPoE001",
       "name": "MAL-CS- Point of entry into Kenya",
       "shortName": "Point of entry",
-      "formName": "Point of entry into Kenya",
+      "formName": "Point of entry",
       "code": "MAL_CS_POINT_OF_ENTRY",
       "valueType": "TEXT",
       "aggregationType": "NONE",
@@ -5346,7 +5346,7 @@
           "compulsory": true,
           "allowProvidedElsewhere": false,
           "sortOrder": 0,
-          "displayInReports": false,
+          "displayInReports": true,
           "allowFutureDate": false,
           "renderOptionsAsRadio": false,
           "skipSynchronization": false,
@@ -5835,25 +5835,6 @@
       },
       "programStageDataElements": [
         {
-          "created": "2024-11-19T08:16:15.170",
-          "lastUpdated": "2024-11-19T09:03:39.882",
-          "programStage": {
-            "id": "hYyB7FUS5eR"
-          },
-          "dataElement": {
-            "id": "qpp5fp1RVaX"
-          },
-          "compulsory": false,
-          "allowProvidedElsewhere": false,
-          "sortOrder": 39,
-          "displayInReports": false,
-          "allowFutureDate": false,
-          "renderOptionsAsRadio": false,
-          "skipSynchronization": false,
-          "skipAnalytics": false,
-          "id": "pELdOpZfWaf"
-        },
-        {
           "created": "2024-11-19T08:16:15.164",
           "lastUpdated": "2024-11-19T09:03:39.881",
           "programStage": {
@@ -6004,25 +5985,6 @@
           "skipSynchronization": false,
           "skipAnalytics": false,
           "id": "lwIqsCG0JeT"
-        },
-        {
-          "created": "2024-11-19T08:16:15.169",
-          "lastUpdated": "2024-11-19T09:03:39.881",
-          "programStage": {
-            "id": "hYyB7FUS5eR"
-          },
-          "dataElement": {
-            "id": "ObiXORrILyV"
-          },
-          "compulsory": true,
-          "allowProvidedElsewhere": false,
-          "sortOrder": 25,
-          "displayInReports": false,
-          "allowFutureDate": false,
-          "renderOptionsAsRadio": false,
-          "skipSynchronization": false,
-          "skipAnalytics": false,
-          "id": "YS61K7jlWjz"
         },
         {
           "created": "2024-11-19T08:16:15.164",
@@ -6310,25 +6272,6 @@
           "id": "ujP6gKTPQuH"
         },
         {
-          "created": "2024-11-19T08:16:15.167",
-          "lastUpdated": "2024-11-19T09:03:39.881",
-          "programStage": {
-            "id": "hYyB7FUS5eR"
-          },
-          "dataElement": {
-            "id": "S6uZEpdNh8o"
-          },
-          "compulsory": false,
-          "allowProvidedElsewhere": false,
-          "sortOrder": 41,
-          "displayInReports": false,
-          "allowFutureDate": false,
-          "renderOptionsAsRadio": false,
-          "skipSynchronization": false,
-          "skipAnalytics": false,
-          "id": "HBzgLORYPJN"
-        },
-        {
           "created": "2024-11-19T08:16:15.165",
           "lastUpdated": "2024-11-19T09:03:39.881",
           "programStage": {
@@ -6386,25 +6329,6 @@
           "id": "aLIj4QcQEjv"
         },
         {
-          "created": "2024-11-19T08:16:15.167",
-          "lastUpdated": "2024-11-19T09:03:39.881",
-          "programStage": {
-            "id": "hYyB7FUS5eR"
-          },
-          "dataElement": {
-            "id": "B1zbtdPXMRk"
-          },
-          "compulsory": false,
-          "allowProvidedElsewhere": false,
-          "sortOrder": 34,
-          "displayInReports": false,
-          "allowFutureDate": false,
-          "renderOptionsAsRadio": false,
-          "skipSynchronization": false,
-          "skipAnalytics": false,
-          "id": "TaVUBIgo6Nl"
-        },
-        {
           "created": "2024-11-19T08:16:15.169",
           "lastUpdated": "2024-11-19T09:03:39.881",
           "programStage": {
@@ -6441,29 +6365,9 @@
           "skipSynchronization": false,
           "skipAnalytics": false,
           "id": "jaoB7pw886P"
-        },
-        {
-          "id": "aPsdCsPoE01",
-          "created": "2026-04-29T11:00:00.000",
-          "lastUpdated": "2026-04-29T11:00:00.000",
-          "programStage": {
-            "id": "hYyB7FUS5eR"
-          },
-          "dataElement": {
-            "id": "aDeCsPoE001"
-          },
-          "compulsory": false,
-          "allowProvidedElsewhere": false,
-          "sortOrder": 40,
-          "displayInReports": true,
-          "allowFutureDate": false,
-          "renderOptionsAsRadio": false,
-          "skipSynchronization": false,
-          "skipAnalytics": false
         }
       ],
       "executionDateLabel": "Date of diagnosis",
-      "dueDateLabel": "Date of diagnosis",
       "autoGenerateEvent": true,
       "validationStrategy": "ON_COMPLETE",
       "displayGenerateEventBox": false,
@@ -6476,7 +6380,7 @@
       "openAfterEnrollment": true,
       "reportDateToUse": "enrollmentDate",
       "sortOrder": 1,
-      "hideDueDate": false,
+      "hideDueDate": true,
       "enableUserAssignment": false,
       "referral": false,
       "id": "hYyB7FUS5eR",
@@ -6497,6 +6401,9 @@
         },
         {
           "id": "zcWv1nfn0WA"
+        },
+        {
+          "id": "aSeCsPrCls0"
         }
       ],
       "notificationTemplates": [],
@@ -7407,6 +7314,63 @@
           "compulsory": true,
           "allowProvidedElsewhere": false,
           "sortOrder": 0,
+          "displayInReports": true,
+          "allowFutureDate": false,
+          "renderOptionsAsRadio": false,
+          "skipSynchronization": false,
+          "skipAnalytics": false
+        },
+        {
+          "created": "2024-11-19T08:16:15.170",
+          "lastUpdated": "2024-11-19T09:03:39.882",
+          "programStage": {
+            "id": "aPsCsTrip01"
+          },
+          "dataElement": {
+            "id": "qpp5fp1RVaX"
+          },
+          "compulsory": false,
+          "allowProvidedElsewhere": false,
+          "sortOrder": 39,
+          "displayInReports": false,
+          "allowFutureDate": false,
+          "renderOptionsAsRadio": false,
+          "skipSynchronization": false,
+          "skipAnalytics": false,
+          "id": "pELdOpZfWaf"
+        },
+        {
+          "created": "2024-11-19T08:16:15.167",
+          "lastUpdated": "2024-11-19T09:03:39.881",
+          "programStage": {
+            "id": "aPsCsTrip01"
+          },
+          "dataElement": {
+            "id": "B1zbtdPXMRk"
+          },
+          "compulsory": false,
+          "allowProvidedElsewhere": false,
+          "sortOrder": 34,
+          "displayInReports": false,
+          "allowFutureDate": false,
+          "renderOptionsAsRadio": false,
+          "skipSynchronization": false,
+          "skipAnalytics": false,
+          "id": "TaVUBIgo6Nl"
+        },
+        {
+          "id": "aPsdCsPoE01",
+          "created": "2026-04-29T11:00:00.000",
+          "lastUpdated": "2026-04-29T11:00:00.000",
+          "programStage": {
+            "id": "aPsCsTrip01"
+          },
+          "dataElement": {
+            "id": "aDeCsPoE001"
+          },
+          "compulsory": false,
+          "allowProvidedElsewhere": false,
+          "sortOrder": 40,
           "displayInReports": true,
           "allowFutureDate": false,
           "renderOptionsAsRadio": false,
@@ -9237,7 +9201,8 @@
       "orgunitScope": false,
       "skipSynchronization": false,
       "id": "B6TnnFMgmCk",
-      "attributeValues": []
+      "attributeValues": [],
+      "formName": "Age"
     },
     {
       "name": "MAL-CS- Address (permanent)",
@@ -9267,8 +9232,8 @@
         "public": "r-------"
       },
       "shortName": "Address (permanent)",
-      "description": "Permanent address of the person or case. This attribute is optional depending on whether the permanent address is different from the current address given.",
-      "formName": "Address (permanent)",
+      "description": "Permanent address",
+      "formName": "Permanent Address",
       "legendSets": [],
       "aggregationType": "DEFAULT",
       "valueType": "TEXT",
@@ -9397,7 +9362,8 @@
       "orgunitScope": false,
       "skipSynchronization": false,
       "id": "spkM2E9dn2J",
-      "attributeValues": []
+      "attributeValues": [],
+      "formName": "Nationality"
     },
     {
       "code": "PATINFO_DOB",
@@ -9579,7 +9545,7 @@
         "public": "r-------"
       },
       "shortName": "Date of birth",
-      "description": "Date of birth. This field can also be used when the date of birth is estimated, in conjunction with another TEA that indicates whether the birth date is estimated.",
+      "description": "Date of birth",
       "formName": "Date of Birth",
       "legendSets": [],
       "aggregationType": "COUNT",
@@ -9726,7 +9692,7 @@
         "public": "r-------"
       },
       "shortName": "Estimated DoB",
-      "description": "TEA that indicates whether the 'date of birth' recorded is estiimated.",
+      "description": "Whether date of birth is estimated",
       "formName": "Date of birth is estimated",
       "legendSets": [],
       "aggregationType": "SUM",
@@ -9847,7 +9813,8 @@
       "orgunitScope": false,
       "skipSynchronization": false,
       "id": "HAZ7VQ730yn",
-      "attributeValues": []
+      "attributeValues": [],
+      "formName": "System Case ID"
     },
     {
       "name": "MAL-CS- Head of Household (Last Name)",
@@ -9978,7 +9945,7 @@
     },
     {
       "code": "FAMILY_NAME",
-      "name": "MAL-CS- Family name",
+      "name": "MAL-CS- Last name",
       "created": "2024-11-19T08:16:14.821",
       "lastUpdated": "2024-11-19T08:16:14.821",
       "translations": [
@@ -10155,9 +10122,9 @@
         },
         "public": "r-------"
       },
-      "shortName": "Family name",
-      "description": "Family name or last name of the patient of case.",
-      "formName": "Family name",
+      "shortName": "Last name",
+      "description": "Last name",
+      "formName": "Last name",
       "legendSets": [],
       "aggregationType": "COUNT",
       "valueType": "TEXT",
@@ -10223,7 +10190,7 @@
         "public": "r-------"
       },
       "shortName": "Address (current)",
-      "description": "Current address of the patient or case.",
+      "description": "Current address",
       "formName": "Current address",
       "legendSets": [],
       "aggregationType": "NONE",
@@ -10520,7 +10487,7 @@
         "public": "r-------"
       },
       "shortName": "Sex",
-      "description": "Biological sex or sex assigned at birth (male, female, unknown).",
+      "description": "Sex",
       "formName": "Sex",
       "legendSets": [],
       "aggregationType": "NONE",
@@ -10635,8 +10602,8 @@
         "public": "r-------"
       },
       "shortName": "Phone number",
-      "description": "Local mobile phone or landline number to contact the client.",
-      "formName": "Contact phone number (local)",
+      "description": "Contact phone number",
+      "formName": "Contact phone number",
       "legendSets": [],
       "aggregationType": "COUNT",
       "valueType": "PHONE_NUMBER",
@@ -10897,7 +10864,8 @@
       "orgunitScope": false,
       "skipSynchronization": false,
       "id": "phxAY4PQdsT",
-      "attributeValues": []
+      "attributeValues": [],
+      "formName": "Locality"
     },
     {
       "name": "MAL-FOCI- Focus Definition",
@@ -11005,6 +10973,52 @@
       "orgunitScope": false,
       "skipSynchronization": false,
       "id": "Kv4fmHVAzwX",
+      "attributeValues": []
+    },
+    {
+      "id": "aTeaCsMidNm",
+      "code": "MIDDLE_NAME",
+      "name": "MAL-CS- Middle name",
+      "shortName": "Middle name",
+      "description": "Middle name",
+      "formName": "Middle Name",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "sharing": {
+        "external": false,
+        "users": {},
+        "userGroups": {
+          "ZXEVDM9XRea": {
+            "displayName": "MAL-CS- Access",
+            "access": "r-------",
+            "id": "ZXEVDM9XRea"
+          },
+          "fRSrUJ6SMGH": {
+            "displayName": "MAL-CS- Data capture",
+            "access": "r-------",
+            "id": "fRSrUJ6SMGH"
+          },
+          "suMb19wGXPR": {
+            "displayName": "MAL-CS- Admin",
+            "access": "rw------",
+            "id": "suMb19wGXPR"
+          }
+        },
+        "public": "r-------"
+      },
+      "legendSets": [],
+      "aggregationType": "COUNT",
+      "valueType": "TEXT",
+      "inherit": false,
+      "displayOnVisitSchedule": false,
+      "displayInListNoProgram": false,
+      "confidential": false,
+      "unique": false,
+      "generated": false,
+      "pattern": "",
+      "orgunitScope": false,
+      "skipSynchronization": false,
       "attributeValues": []
     }
   ],
@@ -47590,7 +47604,86 @@
       "accessLevel": "OPEN",
       "id": "qDkgAbB5Jlk",
       "attributeValues": [],
-      "organisationUnits": [],
+      "organisationUnits": [
+        {
+          "id": "Ws7Sn0k79p2"
+        },
+        {
+          "id": "u5Cd8xpuizf"
+        },
+        {
+          "id": "l0VBmNzYUnH"
+        },
+        {
+          "id": "waBKNttXViB"
+        },
+        {
+          "id": "BjIkwFVOSU7"
+        },
+        {
+          "id": "rW142rztOPK"
+        },
+        {
+          "id": "AOkTJh0nSFF"
+        },
+        {
+          "id": "jKtNJ4fwzW0"
+        },
+        {
+          "id": "lMyiiSDjqq5"
+        },
+        {
+          "id": "l6VQkmptpcO"
+        },
+        {
+          "id": "cF36B2txWGk"
+        },
+        {
+          "id": "EarlDkxHTwP"
+        },
+        {
+          "id": "YCfCQbidoRW"
+        },
+        {
+          "id": "PkOYce4wu1i"
+        },
+        {
+          "id": "sxKXorqxGhW"
+        },
+        {
+          "id": "XzQQ1Kwv9lP"
+        },
+        {
+          "id": "BMmEDy0w1Ot"
+        },
+        {
+          "id": "M58mibZQHdh"
+        },
+        {
+          "id": "lna5hD9un4O"
+        },
+        {
+          "id": "RMXHTIcHNxM"
+        },
+        {
+          "id": "ffwwGma731U"
+        },
+        {
+          "id": "hVGnZZzN3Fp"
+        },
+        {
+          "id": "kv6VZcAEqRF"
+        },
+        {
+          "id": "TfKJYMZEdOB"
+        },
+        {
+          "id": "rHBXAm6kmeS"
+        },
+        {
+          "id": "eWVz6Ym691P"
+        }
+      ],
       "programStages": [
         {
           "id": "hYyB7FUS5eR"
@@ -47702,9 +47795,9 @@
           "program": {
             "id": "qDkgAbB5Jlk"
           },
-          "displayInList": false,
+          "displayInList": true,
           "sortOrder": 3,
-          "mandatory": false,
+          "mandatory": true,
           "allowFutureDate": false,
           "renderOptionsAsRadio": false,
           "searchable": true,
@@ -47727,6 +47820,22 @@
           }
         },
         {
+          "id": "aPteaCsMdNm",
+          "created": "2026-05-10T00:00:00.000",
+          "lastUpdated": "2026-05-10T00:00:00.000",
+          "program": {
+            "id": "qDkgAbB5Jlk"
+          },
+          "displayInList": true,
+          "sortOrder": 3,
+          "mandatory": false,
+          "renderOptionsAsRadio": false,
+          "searchable": true,
+          "trackedEntityAttribute": {
+            "id": "aTeaCsMidNm"
+          }
+        },
+        {
           "name": "Malaria Case Notification, Investigation and Response MAL-CS- Family name",
           "created": "2024-11-19T08:16:12.300",
           "lastUpdated": "2024-11-19T09:51:35.167",
@@ -47742,7 +47851,7 @@
           },
           "displayInList": true,
           "sortOrder": 4,
-          "mandatory": false,
+          "mandatory": true,
           "allowFutureDate": false,
           "renderOptionsAsRadio": false,
           "searchable": true,
@@ -47780,7 +47889,7 @@
           },
           "displayInList": true,
           "sortOrder": 5,
-          "mandatory": true,
+          "mandatory": false,
           "allowFutureDate": false,
           "renderOptionsAsRadio": false,
           "searchable": false,
@@ -47800,44 +47909,6 @@
           "attributeValues": [],
           "trackedEntityAttribute": {
             "id": "NI0QRzJvQ0k"
-          }
-        },
-        {
-          "name": "Malaria Case Notification, Investigation and Response MAL-CS- Date of birth is estimated",
-          "created": "2024-11-19T08:16:12.300",
-          "lastUpdated": "2024-11-19T09:51:35.167",
-          "translations": [],
-          "favorites": [],
-          "sharing": {
-            "external": false,
-            "users": {},
-            "userGroups": {}
-          },
-          "program": {
-            "id": "qDkgAbB5Jlk"
-          },
-          "displayInList": false,
-          "sortOrder": 6,
-          "mandatory": false,
-          "allowFutureDate": false,
-          "renderOptionsAsRadio": false,
-          "searchable": false,
-          "valueType": "TRUE_ONLY",
-          "displayShortName": "MAL-CS- Estimated DoB",
-          "displayName": "Malaria Case Notification, Investigation and Response MAL-CS- Date of birth is estimated",
-          "access": {
-            "manage": true,
-            "externalize": true,
-            "write": true,
-            "read": true,
-            "update": true,
-            "delete": true
-          },
-          "favorite": false,
-          "id": "gRpOC8DvkgW",
-          "attributeValues": [],
-          "trackedEntityAttribute": {
-            "id": "Z1rLc1rVHK8"
           }
         },
         {
@@ -47892,7 +47963,7 @@
           "program": {
             "id": "qDkgAbB5Jlk"
           },
-          "displayInList": false,
+          "displayInList": true,
           "sortOrder": 8,
           "mandatory": true,
           "allowFutureDate": false,
@@ -48188,7 +48259,7 @@
           "program": {
             "id": "qDkgAbB5Jlk"
           },
-          "displayInList": false,
+          "displayInList": true,
           "sortOrder": 16,
           "mandatory": false,
           "renderOptionsAsRadio": false,
@@ -48209,80 +48280,6 @@
           "attributeValues": [],
           "trackedEntityAttribute": {
             "id": "fctSQp5nAYl"
-          }
-        },
-        {
-          "name": "Malaria Case Notification, Investigation and Response Head of Household (First Name)",
-          "created": "2024-11-19T08:16:12.300",
-          "lastUpdated": "2024-11-19T09:51:35.168",
-          "translations": [],
-          "favorites": [],
-          "sharing": {
-            "external": false,
-            "users": {},
-            "userGroups": {}
-          },
-          "program": {
-            "id": "qDkgAbB5Jlk"
-          },
-          "displayInList": false,
-          "sortOrder": 17,
-          "mandatory": false,
-          "renderOptionsAsRadio": false,
-          "searchable": false,
-          "valueType": "TEXT",
-          "displayShortName": "MAL-CS- Head of Household (First Name)",
-          "displayName": "Malaria Case Notification, Investigation and Response Head of Household (First Name)",
-          "access": {
-            "manage": true,
-            "externalize": true,
-            "write": true,
-            "read": true,
-            "update": true,
-            "delete": true
-          },
-          "favorite": false,
-          "id": "s3T59kHbYua",
-          "attributeValues": [],
-          "trackedEntityAttribute": {
-            "id": "YCKldfKePsC"
-          }
-        },
-        {
-          "name": "Malaria Case Notification, Investigation and Response Head of Household (Last Name)",
-          "created": "2024-11-19T08:16:12.300",
-          "lastUpdated": "2024-11-19T09:51:35.168",
-          "translations": [],
-          "favorites": [],
-          "sharing": {
-            "external": false,
-            "users": {},
-            "userGroups": {}
-          },
-          "program": {
-            "id": "qDkgAbB5Jlk"
-          },
-          "displayInList": false,
-          "sortOrder": 18,
-          "mandatory": false,
-          "renderOptionsAsRadio": false,
-          "searchable": false,
-          "valueType": "TEXT",
-          "displayShortName": "MAL-CS- Head of Household (Last Name)",
-          "displayName": "Malaria Case Notification, Investigation and Response Head of Household (Last Name)",
-          "access": {
-            "manage": true,
-            "externalize": true,
-            "write": true,
-            "read": true,
-            "update": true,
-            "delete": true
-          },
-          "favorite": false,
-          "id": "KZlMEf2AFs9",
-          "attributeValues": [],
-          "trackedEntityAttribute": {
-            "id": "uLvB95ZxIUL"
           }
         }
       ]
@@ -48354,7 +48351,86 @@
       "accessLevel": "OPEN",
       "id": "M3xtLkYBlKI",
       "attributeValues": [],
-      "organisationUnits": [],
+      "organisationUnits": [
+        {
+          "id": "Ws7Sn0k79p2"
+        },
+        {
+          "id": "u5Cd8xpuizf"
+        },
+        {
+          "id": "l0VBmNzYUnH"
+        },
+        {
+          "id": "waBKNttXViB"
+        },
+        {
+          "id": "BjIkwFVOSU7"
+        },
+        {
+          "id": "rW142rztOPK"
+        },
+        {
+          "id": "AOkTJh0nSFF"
+        },
+        {
+          "id": "jKtNJ4fwzW0"
+        },
+        {
+          "id": "lMyiiSDjqq5"
+        },
+        {
+          "id": "l6VQkmptpcO"
+        },
+        {
+          "id": "cF36B2txWGk"
+        },
+        {
+          "id": "EarlDkxHTwP"
+        },
+        {
+          "id": "YCfCQbidoRW"
+        },
+        {
+          "id": "PkOYce4wu1i"
+        },
+        {
+          "id": "sxKXorqxGhW"
+        },
+        {
+          "id": "XzQQ1Kwv9lP"
+        },
+        {
+          "id": "BMmEDy0w1Ot"
+        },
+        {
+          "id": "M58mibZQHdh"
+        },
+        {
+          "id": "lna5hD9un4O"
+        },
+        {
+          "id": "RMXHTIcHNxM"
+        },
+        {
+          "id": "ffwwGma731U"
+        },
+        {
+          "id": "hVGnZZzN3Fp"
+        },
+        {
+          "id": "kv6VZcAEqRF"
+        },
+        {
+          "id": "TfKJYMZEdOB"
+        },
+        {
+          "id": "rHBXAm6kmeS"
+        },
+        {
+          "id": "eWVz6Ym691P"
+        }
+      ],
       "programStages": [
         {
           "id": "CWaAcQYKVpq"
@@ -48637,7 +48713,7 @@
         }
       ],
       "programIndicators": [],
-      "sortOrder": 3,
+      "sortOrder": 4,
       "renderType": {
         "MOBILE": {
           "type": "LISTING"
@@ -48706,7 +48782,7 @@
       "id": "kqVEEJXregZ"
     },
     {
-      "name": "MAL-CS- Travel Details",
+      "name": "MAL-CS- Travel screening",
       "created": "2024-11-19T08:16:15.022",
       "lastUpdated": "2024-11-19T08:16:15.022",
       "translations": [
@@ -48724,25 +48800,10 @@
           "id": "hiymQVgVG2v"
         },
         {
-          "id": "qpp5fp1RVaX"
-        },
-        {
           "id": "OhU3RfPlQGR"
         },
         {
-          "id": "B1zbtdPXMRk"
-        },
-        {
           "id": "i7JwJXVEl2C"
-        },
-        {
-          "id": "bcGuRgKDZei"
-        },
-        {
-          "id": "pIcW9I0z5LL"
-        },
-        {
-          "id": "aDeCsPoE001"
         }
       ],
       "programIndicators": [],
@@ -48830,7 +48891,7 @@
         }
       ],
       "programIndicators": [],
-      "sortOrder": 4,
+      "sortOrder": 5,
       "renderType": {
         "MOBILE": {
           "type": "LISTING"
@@ -49107,9 +49168,6 @@
           "id": "YEpmDm1I01R"
         },
         {
-          "id": "S6uZEpdNh8o"
-        },
-        {
           "id": "kJiPLxGq2yI"
         },
         {
@@ -49188,6 +49246,15 @@
         },
         {
           "id": "BRNQ61bbt28"
+        },
+        {
+          "id": "qpp5fp1RVaX"
+        },
+        {
+          "id": "B1zbtdPXMRk"
+        },
+        {
+          "id": "aDeCsPoE001"
         }
       ],
       "renderType": {
@@ -49503,6 +49570,35 @@
         }
       },
       "attributeValues": []
+    },
+    {
+      "id": "aSeCsPrCls0",
+      "name": "MAL-CS- Preliminary classification",
+      "displayName": "MAL-CS- Preliminary classification",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "programStage": {
+        "id": "hYyB7FUS5eR"
+      },
+      "dataElements": [
+        {
+          "id": "bcGuRgKDZei"
+        },
+        {
+          "id": "pIcW9I0z5LL"
+        }
+      ],
+      "programIndicators": [],
+      "sortOrder": 3,
+      "renderType": {
+        "MOBILE": {
+          "type": "LISTING"
+        },
+        "DESKTOP": {
+          "type": "LISTING"
+        }
+      }
     }
   ],
   "programRules": [
@@ -49623,7 +49719,7 @@
           "id": "GOE8e5rbMKr"
         }
       ],
-      "condition": "!d2:hasValue('symptom_onset_date') && d2:hasValue('days_with_symptoms')",
+      "condition": "!d2:hasValue('MAL-CS- symptom_onset_date') && d2:hasValue('MAL-CS- days_with_symptoms')",
       "priority": 20,
       "id": "jsVq7Xj8g9c"
     },
@@ -49641,7 +49737,7 @@
           "id": "e5U1qKGFzcc"
         }
       ],
-      "condition": "(d2:hasValue('HHMalariaTest') && d2:hasValue('HHResidents'))  && (#{MAL-CS- HHMalariaTest} > #{MAL-CS- HHResidents})",
+      "condition": "(d2:hasValue('MAL-CS- HHMalariaTest') && d2:hasValue('MAL-CS- HHResidents'))  && (#{MAL-CS- HHMalariaTest} > #{MAL-CS- HHResidents})",
       "id": "nMmnj4Nb2vc"
     },
     {
@@ -49723,7 +49819,7 @@
       "id": "o1I4C1t0m6x"
     },
     {
-      "name": "MAL-CS- Residents who own a bed net > Residents in household",
+      "name": "MAL-CS- Insecticide-treated nets > Residents in household",
       "created": "2024-11-19T08:16:17.260",
       "lastUpdated": "2024-11-19T08:16:17.260",
       "translations": [],
@@ -49736,7 +49832,7 @@
           "id": "l71jGMW1AOK"
         }
       ],
-      "condition": "(d2:hasValue('HHownbednet') && d2:hasValue('HHResidents')) && (#{MAL-CS- HHownbednet} > #{MAL-CS- HHResidents})",
+      "condition": "(d2:hasValue('MAL-CS- HHownbednet') && d2:hasValue('MAL-CS- HHResidents')) && (#{MAL-CS- HHownbednet} > #{MAL-CS- HHResidents})",
       "id": "mfRXzxXthu2"
     },
     {
@@ -49809,7 +49905,7 @@
         "id": "qDkgAbB5Jlk"
       },
       "programStage": {
-        "id": "hYyB7FUS5eR"
+        "id": "aPsCsTrip01"
       },
       "programRuleActions": [
         {
@@ -49849,7 +49945,7 @@
           "id": "marhdqVJTO1"
         }
       ],
-      "condition": "d2:hasValue('CaseClassifiedAs')",
+      "condition": "d2:hasValue('MAL-CS- CaseClassifiedAs')",
       "id": "nmNzVmTYZOb"
     },
     {
@@ -49869,7 +49965,7 @@
       "id": "a81cE9cycNk"
     },
     {
-      "name": "MAL-CS- Residents who slept under net the previous night > Residents in household",
+      "name": "MAL-CS- Residents who slept under an insecticide-treated net > Residents in household",
       "created": "2024-11-19T08:16:17.260",
       "lastUpdated": "2024-11-19T08:16:17.260",
       "translations": [],
@@ -49882,7 +49978,7 @@
           "id": "ZRWFj3lbeH1"
         }
       ],
-      "condition": "(d2:hasValue('HHSleptUnderNet') && d2:hasValue('HHResidents')) && (#{MAL-CS- HHSleptUnderNet} > #{MAL-CS- HHResidents})",
+      "condition": "(d2:hasValue('MAL-CS- HHSleptUnderNet') && d2:hasValue('MAL-CS- HHResidents')) && (#{MAL-CS- HHSleptUnderNet} > #{MAL-CS- HHResidents})",
       "id": "lcpfnocmJ8z"
     },
     {
@@ -49901,7 +49997,7 @@
           "id": "iHx2T5mr7gU"
         }
       ],
-      "condition": "!d2:hasValue( 'notification_date' )",
+      "condition": "!d2:hasValue( 'MAL-CS- notification_date' )",
       "priority": 1,
       "id": "Co9AGieq1lZ"
     },
@@ -49956,12 +50052,12 @@
           "id": "z6YsXSrfhXc"
         }
       ],
-      "condition": "d2:hasValue('TestedBy')",
+      "condition": "d2:hasValue('MAL-CS- TestedBy')",
       "priority": 2,
       "id": "amqPvJ3L7oK"
     },
     {
-      "name": "MAL-CS- Hide pregnancy trimester when not pregnant or under 10",
+      "name": "MAL-CS- Hide pregnancy trimester unless pregnant is YES",
       "created": "2024-11-19T08:16:17.260",
       "lastUpdated": "2024-11-19T08:16:17.260",
       "translations": [
@@ -49980,7 +50076,7 @@
           "id": "mI3HmNBrh2E"
         }
       ],
-      "condition": "(A{Sex} == 'FEMALE' && (d2:yearsBetween(A{dateofbirth}, V{current_date}) >= 10) && A{pregnant}=='NO')  || !d2:hasValue('pregnant')",
+      "condition": "A{MAL-CS- pregnant} != 'YES'",
       "priority": 3,
       "id": "fXygq9QkamN"
     },
@@ -49998,7 +50094,7 @@
           "id": "YiSKHqXoQ7p"
         }
       ],
-      "condition": "d2:hasValue('MalariaSpecies')",
+      "condition": "d2:hasValue('MAL-CS- MalariaSpecies')",
       "id": "P2WqApkndXb"
     },
     {
@@ -50035,7 +50131,7 @@
           "id": "uJ39dKuMI2D"
         }
       ],
-      "condition": "(d2:hasValue('HHMalariaTest') && d2:hasValue('HHMalariaPositive'))  && (#{MAL-CS- HHMalariaPositive} > #{MAL-CS- HHMalariaTest})",
+      "condition": "(d2:hasValue('MAL-CS- HHMalariaTest') && d2:hasValue('MAL-CS- HHMalariaPositive'))  && (#{MAL-CS- HHMalariaPositive} > #{MAL-CS- HHMalariaTest})",
       "id": "JVzsxIkGzAK"
     },
     {
@@ -50072,7 +50168,7 @@
           "id": "OcocyFmdJcZ"
         }
       ],
-      "condition": "d2:hasValue( 'Admitted_previous' )",
+      "condition": "d2:hasValue( 'MAL-CS- Admitted_previous' )",
       "priority": 10,
       "id": "PDZeegogWhP"
     },
@@ -50110,7 +50206,7 @@
           "id": "A42FxZlS70G"
         }
       ],
-      "condition": "d2:hasValue( 'DetectionSettingNewestDiagnosis' )",
+      "condition": "d2:hasValue( 'MAL-CS- DetectionSettingNewestDiagnosis' )",
       "priority": 10,
       "id": "kGe41u6HxR4"
     },
@@ -50167,7 +50263,7 @@
           "id": "ndWZWfq48Ch"
         }
       ],
-      "condition": "d2:daysBetween(#{MAL-CS- symptom_onset_date}, V{event_date}) > 0",
+      "condition": "d2:hasValue(#{MAL-CS- symptom_onset_date}) && #{MAL-CS- symptom_onset_date} > V{event_date}",
       "priority": 10,
       "id": "bgcHuAXU2zw"
     },
@@ -50188,7 +50284,7 @@
           "id": "djuDqDHBuDM"
         }
       ],
-      "condition": "d2:hasValue( 'DetectionSettingNewestDiagnosis' ) == false",
+      "condition": "d2:hasValue( 'MAL-CS- DetectionSettingNewestDiagnosis' ) == false",
       "priority": 10,
       "id": "gUJMdn2k9q0"
     },
@@ -50217,7 +50313,7 @@
           "id": "xigvcIQrAY5"
         }
       ],
-      "condition": "d2:hasValue( A{dateofbirth} )",
+      "condition": "d2:hasValue( A{MAL-CS- dateofbirth} )",
       "id": "woDbRbosGCn"
     },
     {
@@ -50230,7 +50326,7 @@
         "id": "qDkgAbB5Jlk"
       },
       "programStage": {
-        "id": "hYyB7FUS5eR"
+        "id": "aPsCsTrip01"
       },
       "programRuleActions": [
         {
@@ -50274,7 +50370,7 @@
           "id": "QNeo7elbVid"
         }
       ],
-      "condition": "d2:hasValue('days_with_symptoms')",
+      "condition": "d2:hasValue('MAL-CS- days_with_symptoms')",
       "priority": 10,
       "id": "WFYSQidLXEf"
     },
@@ -50318,7 +50414,7 @@
           "id": "ZUCIdgghTWL"
         }
       ],
-      "condition": "d2:hasValue('symptom_onset_date') && !d2:hasValue('days_with_symptoms') && #{MAL-CS- symptom_onset_date} != '' && d2:daysBetween(#{MAL-CS- symptom_onset_date}, V{event_date}) >= 0",
+      "condition": "d2:hasValue(#{MAL-CS- symptom_onset_date}) && !d2:hasValue(#{MAL-CS- days_with_symptoms}) && #{MAL-CS- symptom_onset_date} <= V{event_date}",
       "priority": 10,
       "id": "DrYcwLbT2il"
     },
@@ -50339,7 +50435,7 @@
           "id": "SAJWGPbTFEt"
         }
       ],
-      "condition": "d2:hasValue( 'MalariaSpecies' )",
+      "condition": "d2:hasValue( 'MAL-CS- MalariaSpecies' )",
       "priority": 10,
       "id": "LXpKv2W5fi2"
     },
@@ -50396,7 +50492,7 @@
           "id": "SgSxGbuVNvA"
         }
       ],
-      "condition": "A{Sex} != 'FEMALE'",
+      "condition": "A{MAL-CS- Sex} != 'FEMALE'",
       "priority": 1,
       "id": "L7XfyMC25Av"
     },
@@ -50461,7 +50557,7 @@
       "id": "JizPUKOPn9N"
     },
     {
-      "name": "MAL-CS- Hide pregnancy status for under-10 females",
+      "name": "MAL-CS- Hide pregnancy unless female of reproductive age (10-70)",
       "created": "2024-11-19T08:16:17.260",
       "lastUpdated": "2024-11-19T08:16:17.260",
       "translations": [
@@ -50480,7 +50576,7 @@
           "id": "f9B6OgcsICY"
         }
       ],
-      "condition": "A{Sex} == 'FEMALE' && (d2:yearsBetween(A{dateofbirth}, V{current_date}) < 10)",
+      "condition": "A{MAL-CS- Sex} != 'FEMALE' || (d2:hasValue(A{MAL-CS- AgeYears}) && (A{MAL-CS- AgeYears} < 10 || A{MAL-CS- AgeYears} > 70))",
       "priority": 2,
       "id": "hhsVY8oobaz"
     },
@@ -50515,13 +50611,13 @@
           "id": "Ign5a9rfcQW"
         }
       ],
-      "condition": "d2:hasValue('TestedBy') && #{MAL-CS- MalariaSpecies} == ''",
+      "condition": "d2:hasValue('MAL-CS- TestedBy') && #{MAL-CS- MalariaSpecies} == ''",
       "id": "Xc2gb715H50"
     },
     {
       "id": "aPrCsHidFoc",
-      "name": "MAL-CS- Hide focus investigation when case is imported or unclassified",
-      "description": "Hides Stage 5 (Routine focus investigation & response) unless the case has been classified as indigenous (acquired locally or in another county). Per Kenya CBS workshop §4.4 and slide 16: focus investigation is reserved for indigenous cases.",
+      "name": "MAL-CS- Hide Routine focus investigation unless Final classification is Indigenous (locally acquired)",
+      "description": "Show 'Routine focus investigation & response' only when 'Final case classification' (Case outcome stage) is INDIGENOUS_LOCAL.",
       "created": "2026-04-28T12:30:00.000",
       "lastUpdated": "2026-04-28T12:30:00.000",
       "translations": [],
@@ -50533,7 +50629,7 @@
           "id": "aAcCsHidFoc"
         }
       ],
-      "condition": "!d2:hasValue('CaseClassifiedAs') || #{MAL-CS- CaseClassifiedAs} == 'IMPORTED'"
+      "condition": "!d2:hasValue('MAL-CS- FinalClassification') || #{MAL-CS- FinalClassification} != 'INDIGENOUS_LOCAL'"
     },
     {
       "id": "aPrCsHidTrv",
@@ -50554,16 +50650,13 @@
     },
     {
       "id": "aPrCsTripIn",
-      "name": "MAL-CS- Hide outside-Kenya fields when trip is within Kenya",
-      "description": "Within a Travel history event, when Trip type = WITHIN_COUNTRY, hide the outside-Kenya fields (country, state/region, town, dates).",
+      "name": "MAL-CS- Hide outside-country fields when trip is within country",
+      "description": "Within a Travel history event, when Trip type = WITHIN_COUNTRY, hide the outside-country fields (country, state/region/province, town, arrival/return dates, last-month-outside, point of entry).",
       "created": "2026-04-28T09:29:32.859+0300",
       "lastUpdated": "2026-04-28T09:29:32.859+0300",
       "translations": [],
       "program": {
         "id": "qDkgAbB5Jlk"
-      },
-      "programStage": {
-        "id": "aPsCsTrip01"
       },
       "programRuleActions": [
         {
@@ -50580,22 +50673,25 @@
         },
         {
           "id": "aAcTrInFa05"
+        },
+        {
+          "id": "aAcTrInFa06"
+        },
+        {
+          "id": "aAcTrInFa07"
         }
       ],
       "condition": "#{MAL-CS- TripType} == 'WITHIN_COUNTRY'"
     },
     {
       "id": "aPrCsTripOu",
-      "name": "MAL-CS- Hide within-Kenya fields when trip is outside Kenya",
-      "description": "Within a Travel history event, when Trip type = OUTSIDE_COUNTRY, hide the within-Kenya fields (county, town, dates).",
+      "name": "MAL-CS- Hide within-country fields when trip is outside country",
+      "description": "Within a Travel history event, when Trip type = OUTSIDE_COUNTRY, hide the within-country fields (county, town, arrival/return dates, last-month-within).",
       "created": "2026-04-28T09:29:32.859+0300",
       "lastUpdated": "2026-04-28T09:29:32.859+0300",
       "translations": [],
       "program": {
         "id": "qDkgAbB5Jlk"
-      },
-      "programStage": {
-        "id": "aPsCsTrip01"
       },
       "programRuleActions": [
         {
@@ -50609,13 +50705,16 @@
         },
         {
           "id": "aAcTrOuFa04"
+        },
+        {
+          "id": "aAcTrOuFa05"
         }
       ],
       "condition": "#{MAL-CS- TripType} == 'OUTSIDE_COUNTRY'"
     },
     {
       "id": "aPrCsAgeMax",
-      "name": "MAL-CS- Age cannot exceed 120 years",
+      "name": "MAL-CS- Age must be less than 150 years",
       "description": "Sanity check: blocks save if Age > 120. Per DATA-04 / workshop §4.6 — fields that drive analysis should be validated.",
       "created": "2026-04-28T13:00:00.000",
       "lastUpdated": "2026-04-28T13:00:00.000",
@@ -50628,7 +50727,7 @@
           "id": "aAcCsAgeMax"
         }
       ],
-      "condition": "#{MAL-CS- AgeYears} > 120"
+      "condition": "#{MAL-CS- AgeYears} >= 150"
     },
     {
       "id": "aPrCsTmpRng",
@@ -50645,7 +50744,7 @@
           "id": "aAcCsTmpRng"
         }
       ],
-      "condition": "d2:hasValue('Temperature') && (#{MAL-CS- Temperature} < 30 || #{MAL-CS- Temperature} > 45)"
+      "condition": "d2:hasValue('MAL-CS- Temperature') && (#{MAL-CS- Temperature} < 35 || #{MAL-CS- Temperature} > 42)"
     },
     {
       "id": "aPrCsSymptD",
@@ -50679,7 +50778,7 @@
           "id": "aAcCsNotDat"
         }
       ],
-      "condition": "d2:hasValue('notification_date') && d2:hasValue('Diagnosis_date_previous') && d2:daysBetween(#{MAL-CS- Diagnosis_date_previous}, #{MAL-CS- notification_date}) < 0"
+      "condition": "d2:hasValue('MAL-CS- notification_date') && d2:hasValue('MAL-CS- Diagnosis_date_previous') && #{MAL-CS- notification_date} < #{MAL-CS- Diagnosis_date_previous}"
     },
     {
       "id": "aPrCsAgeOrD",
@@ -50696,7 +50795,7 @@
           "id": "aAcCsAgeOrD"
         }
       ],
-      "condition": "!d2:hasValue('dateofbirth') && !d2:hasValue('AgeYears')"
+      "condition": "!d2:hasValue('MAL-CS- dateofbirth') && !d2:hasValue('MAL-CS- AgeYears')"
     },
     {
       "id": "aPrCsOccOth",
@@ -50730,7 +50829,7 @@
           "id": "aAcCsHidMDA"
         }
       ],
-      "condition": "!d2:hasValue('MDA') || !#{MAL-CS- MDA}"
+      "condition": "!d2:hasValue('MAL-CS- MDA') || !#{MAL-CS- MDA}"
     },
     {
       "id": "aPrCsHidPoE",
@@ -50747,7 +50846,7 @@
           "id": "aAcCsHidPoE"
         }
       ],
-      "condition": "!d2:hasValue('recent_travel_outside_country') || #{MAL-CS- recent_travel_outside_country} != 'YES'"
+      "condition": "!d2:hasValue('MAL-CS- recent_travel_outside_country') || #{MAL-CS- recent_travel_outside_country} != 'YES'"
     },
     {
       "name": "MAL-FOCI- Display a Check next to previous Indoor residual spraying if it was previously selected as an action",
@@ -50766,7 +50865,7 @@
           "id": "YoMdvAGhHtC"
         }
       ],
-      "condition": "d2:hasValue( 'Indoor residual Spraying PREVIOUS' )",
+      "condition": "d2:hasValue( 'MAL-FOCI- Indoor residual Spraying PREVIOUS' )",
       "id": "ITYLhBRfOZA"
     },
     {
@@ -50786,7 +50885,7 @@
           "id": "JyUlX2Sjaax"
         }
       ],
-      "condition": "d2:hasValue( 'Previous Focus Classification' )",
+      "condition": "d2:hasValue( 'MAL-FOCI- Previous Focus Classification' )",
       "id": "Ogo0Ciuybz3"
     },
     {
@@ -50825,7 +50924,7 @@
           "id": "giT4BvmhiDy"
         }
       ],
-      "condition": "d2:hasValue( 'Larval Source Management PREVIOUS' )",
+      "condition": "d2:hasValue( 'MAL-FOCI- Larval Source Management PREVIOUS' )",
       "id": "WhQGnsfxs7j"
     },
     {
@@ -50848,7 +50947,7 @@
           "id": "ooGEXqR0xYa"
         }
       ],
-      "condition": "d2:hasValue( 'date_of_classification_previous' ) == true",
+      "condition": "d2:hasValue( 'MAL-FOCI- date_of_classification_previous' ) == true",
       "priority": 10,
       "id": "nkd671Zt84p"
     },
@@ -50869,7 +50968,7 @@
           "id": "vzBu0p0ehSo"
         }
       ],
-      "condition": "!d2:hasValue( 'PopulationTypeOther' ) || !#{MAL-FOCI- PopulationTypeOther}",
+      "condition": "!d2:hasValue( 'MAL-FOCI- PopulationTypeOther' ) || !#{MAL-FOCI- PopulationTypeOther}",
       "id": "IAWNVLOF8Rd"
     },
     {
@@ -50886,7 +50985,7 @@
           "id": "qm8owhoPzQZ"
         }
       ],
-      "condition": "d2:hasValue('FociClassification')",
+      "condition": "d2:hasValue('MAL-FOCI- FociClassification')",
       "id": "TxkEg880fsw"
     },
     {
@@ -50925,7 +51024,7 @@
           "id": "aDzf0kMpBNx"
         }
       ],
-      "condition": "d2:hasValue( 'date_of_classification_previous' ) == false  || d2:hasValue( 'date_of_classification_previous' ) == false",
+      "condition": "d2:hasValue( 'MAL-FOCI- date_of_classification_previous' ) == false  || d2:hasValue( 'MAL-FOCI- date_of_classification_previous' ) == false",
       "priority": 20,
       "id": "mIDKsALzkMc"
     },
@@ -50965,7 +51064,7 @@
           "id": "GrYpyC02zNT"
         }
       ],
-      "condition": "d2:hasValue( 'LLIN PREVIOUS' )",
+      "condition": "d2:hasValue( 'MAL-FOCI- LLIN PREVIOUS' )",
       "id": "HuhD0jX9ARr"
     },
     {
@@ -50984,6 +51083,23 @@
       ],
       "condition": "!#{MAL-FOCI- DevelopmentActivity}",
       "id": "dCKxEP5bGvh"
+    },
+    {
+      "id": "aPrCsWgtRng",
+      "name": "MAL-CS- Weight outside expected range",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "program": {
+        "id": "qDkgAbB5Jlk"
+      },
+      "condition": "d2:hasValue('MAL-CS- Weight') && (#{MAL-CS- Weight} < 1 || #{MAL-CS- Weight} > 250)",
+      "programRuleActions": [
+        {
+          "id": "aAcCsWgtRng"
+        }
+      ],
+      "description": "Warns if weight is outside 1–250 kg plausibility range."
     }
   ],
   "categories": [
@@ -51095,13 +51211,13 @@
       },
       "options": [
         {
-          "id": "QvsN5YbIRpc"
-        },
-        {
           "id": "zm9mmAKFR58"
         },
         {
           "id": "IvGjIOM4s9m"
+        },
+        {
+          "id": "QvsN5YbIRpc"
         }
       ],
       "valueType": "TEXT",
@@ -51138,16 +51254,16 @@
       },
       "options": [
         {
-          "id": "Jb9odEvyDPV"
+          "id": "zhcSwzb5iBx"
+        },
+        {
+          "id": "WRyNDeAEg4D"
         },
         {
           "id": "EzAevElWUxT"
         },
         {
-          "id": "zhcSwzb5iBx"
-        },
-        {
-          "id": "WRyNDeAEg4D"
+          "id": "Jb9odEvyDPV"
         },
         {
           "id": "cCX2TagdKMQ"
@@ -51187,13 +51303,13 @@
       },
       "options": [
         {
-          "id": "WGABqbFshO0"
+          "id": "LIwqxveI8iZ"
         },
         {
           "id": "urxD9lCwKFS"
         },
         {
-          "id": "LIwqxveI8iZ"
+          "id": "WGABqbFshO0"
         }
       ],
       "valueType": "TEXT",
@@ -51239,10 +51355,10 @@
           "id": "SepVHxunjMN"
         },
         {
-          "id": "fa1IdKtq4VX"
+          "id": "xod2M9f6Jgo"
         },
         {
-          "id": "xod2M9f6Jgo"
+          "id": "fa1IdKtq4VX"
         }
       ],
       "valueType": "TEXT",
@@ -51285,10 +51401,10 @@
       },
       "options": [
         {
-          "id": "V5bPXPrlC6y"
+          "id": "jv0japmja59"
         },
         {
-          "id": "jv0japmja59"
+          "id": "V5bPXPrlC6y"
         }
       ],
       "valueType": "TEXT",
@@ -51325,13 +51441,13 @@
       },
       "options": [
         {
-          "id": "yEamagZmfQ4"
-        },
-        {
           "id": "FRmCBnspuhB"
         },
         {
           "id": "dd1ExFs9LPG"
+        },
+        {
+          "id": "yEamagZmfQ4"
         }
       ],
       "valueType": "TEXT",
@@ -51368,49 +51484,49 @@
       },
       "options": [
         {
+          "id": "N4NqCdtr1rg"
+        },
+        {
+          "id": "c4InhPUkdwr"
+        },
+        {
+          "id": "aOpCsOcc005"
+        },
+        {
+          "id": "m2snH1DP7ye"
+        },
+        {
           "id": "rrIT8BcZ006"
         },
         {
+          "id": "aOpCsOccOth"
+        },
+        {
+          "id": "aOpCsOcc004"
+        },
+        {
+          "id": "aOpCsOcc006"
+        },
+        {
+          "id": "biGwbcZS9gj"
+        },
+        {
+          "id": "aOpCsOcc002"
+        },
+        {
           "id": "Cso1wwHKQud"
+        },
+        {
+          "id": "aOpCsOcc001"
+        },
+        {
+          "id": "aOpCsOcc003"
         },
         {
           "id": "PDzpnKM3Vsj"
         },
         {
           "id": "Gt0frdIbqJw"
-        },
-        {
-          "id": "m2snH1DP7ye"
-        },
-        {
-          "id": "biGwbcZS9gj"
-        },
-        {
-          "id": "c4InhPUkdwr"
-        },
-        {
-          "id": "N4NqCdtr1rg"
-        },
-        {
-          "id": "aOpCsOccOth"
-        },
-        {
-          "id": "aOpCsOcc001"
-        },
-        {
-          "id": "aOpCsOcc002"
-        },
-        {
-          "id": "aOpCsOcc003"
-        },
-        {
-          "id": "aOpCsOcc004"
-        },
-        {
-          "id": "aOpCsOcc005"
-        },
-        {
-          "id": "aOpCsOcc006"
         }
       ],
       "valueType": "TEXT",
@@ -51580,6 +51696,9 @@
           "id": "Tip7kcFjydR"
         },
         {
+          "id": "UNQndlLuT6z"
+        },
+        {
           "id": "ZMRxkXvOSHd"
         },
         {
@@ -51587,9 +51706,6 @@
         },
         {
           "id": "e73WCSot5Kz"
-        },
-        {
-          "id": "UNQndlLuT6z"
         },
         {
           "id": "jg2D4zXeOEW"
@@ -52174,10 +52290,10 @@
           "id": "QBbuw7ibNxz"
         },
         {
-          "id": "rFyxYwKsUHn"
+          "id": "slJul3ojjA4"
         },
         {
-          "id": "slJul3ojjA4"
+          "id": "rFyxYwKsUHn"
         },
         {
           "id": "J6NKBEYkEIX"
@@ -52253,10 +52369,10 @@
           "id": "aZSt22RzMsO"
         },
         {
-          "id": "pqr1wiQtHYA"
+          "id": "ByCTDFCq25s"
         },
         {
-          "id": "ByCTDFCq25s"
+          "id": "pqr1wiQtHYA"
         }
       ],
       "valueType": "TEXT",
@@ -52358,10 +52474,10 @@
       },
       "options": [
         {
-          "id": "hEhl7FOtnR7"
+          "id": "I4tpTPGwr5V"
         },
         {
-          "id": "I4tpTPGwr5V"
+          "id": "hEhl7FOtnR7"
         }
       ],
       "valueType": "TEXT",
@@ -52404,9 +52520,6 @@
           "id": "C6kzBjY7pXw"
         },
         {
-          "id": "OsACqY1GJzK"
-        },
-        {
           "id": "Rjc8Y0QlvuX"
         },
         {
@@ -52414,6 +52527,9 @@
         },
         {
           "id": "YiifH4PiJw2"
+        },
+        {
+          "id": "OsACqY1GJzK"
         },
         {
           "id": "ceQTrUdt1jM"
@@ -52431,10 +52547,10 @@
           "id": "gZG3faRCr0F"
         },
         {
-          "id": "LrXCMtamvId"
+          "id": "MSDa83iRAsb"
         },
         {
-          "id": "MSDa83iRAsb"
+          "id": "LrXCMtamvId"
         }
       ],
       "valueType": "TEXT",
@@ -52503,10 +52619,10 @@
       },
       "options": [
         {
-          "id": "o6jrih59gbt"
+          "id": "YWFCDkSCUy7"
         },
         {
-          "id": "YWFCDkSCUy7"
+          "id": "o6jrih59gbt"
         }
       ],
       "valueType": "TEXT",
@@ -52666,13 +52782,13 @@
       },
       "options": [
         {
-          "id": "TYjCSWeVOVC"
-        },
-        {
           "id": "uQn3GDQGGdj"
         },
         {
           "id": "lsPBHwWUnwy"
+        },
+        {
+          "id": "TYjCSWeVOVC"
         }
       ],
       "valueType": "TEXT",
@@ -52820,6 +52936,12 @@
       },
       "options": [
         {
+          "id": "tzdyRUafs1l"
+        },
+        {
+          "id": "cC5xB0pYItb"
+        },
+        {
           "id": "OXI2jTmPOfD"
         },
         {
@@ -52833,12 +52955,6 @@
         },
         {
           "id": "xsAJv6Qivlj"
-        },
-        {
-          "id": "tzdyRUafs1l"
-        },
-        {
-          "id": "cC5xB0pYItb"
         }
       ],
       "valueType": "TEXT",
@@ -52878,10 +52994,10 @@
       },
       "options": [
         {
-          "id": "aOpCsTripIn"
+          "id": "aOpCsTripOu"
         },
         {
-          "id": "aOpCsTripOu"
+          "id": "aOpCsTripIn"
         }
       ],
       "attributeValues": []
@@ -52938,22 +53054,16 @@
       "lastUpdated": "2026-04-29T11:00:00.000",
       "options": [
         {
-          "id": "aOpCsPoE001"
-        },
-        {
-          "id": "aOpCsPoE002"
-        },
-        {
-          "id": "aOpCsPoE003"
-        },
-        {
-          "id": "aOpCsPoE004"
-        },
-        {
           "id": "aOpCsPoE005"
         },
         {
-          "id": "aOpCsPoE006"
+          "id": "aOpCsPoE009"
+        },
+        {
+          "id": "aOpCsPoE001"
+        },
+        {
+          "id": "aOpCsPoE004"
         },
         {
           "id": "aOpCsPoE007"
@@ -52962,43 +53072,82 @@
           "id": "aOpCsPoE008"
         },
         {
-          "id": "aOpCsPoE009"
+          "id": "aOpCsPoE002"
         },
         {
-          "id": "aOpCsPoE010"
+          "id": "aOpCsPoE006"
         },
         {
-          "id": "aOpCsPoE011"
+          "id": "aOpCsPoE003"
         },
         {
-          "id": "aOpCsPoE012"
+          "id": "aOpCsPoE029"
         },
         {
-          "id": "aOpCsPoE013"
+          "id": "aOpCsPoE028"
         },
         {
-          "id": "aOpCsPoE014"
+          "id": "aOpCsPoE031"
         },
         {
-          "id": "aOpCsPoE015"
+          "id": "aOpCsPoE030"
+        },
+        {
+          "id": "aOpCsPoE033"
         },
         {
           "id": "aOpCsPoE016"
         },
         {
-          "id": "aOpCsPoE017"
+          "id": "aOpCsPoE014"
+        },
+        {
+          "id": "aOpCsPoE012"
+        },
+        {
+          "id": "aOpCsPoE010"
         },
         {
           "id": "aOpCsPoE018"
         },
         {
-          "id": "aOpCsPoE019"
+          "id": "aOpCsPoE017"
+        },
+        {
+          "id": "aOpCsPoE021"
+        },
+        {
+          "id": "aOpCsPoE015"
         },
         {
           "id": "aOpCsPoE020"
         },
         {
-          "id": "aOpCsPoE021"
+          "id": "aOpCsPoE013"
+        },
+        {
+          "id": "aOpCsPoE019"
+        },
+        {
+          "id": "aOpCsPoE011"
+        },
+        {
+          "id": "aOpCsPoE036"
+        },
+        {
+          "id": "aOpCsPoE035"
+        },
+        {
+          "id": "aOpCsPoE032"
+        },
+        {
+          "id": "aOpCsPoE034"
+        },
+        {
+          "id": "aOpCsPoE024"
+        },
+        {
+          "id": "aOpCsPoE027"
         },
         {
           "id": "aOpCsPoE022"
@@ -53007,43 +53156,10 @@
           "id": "aOpCsPoE023"
         },
         {
-          "id": "aOpCsPoE024"
-        },
-        {
-          "id": "aOpCsPoE025"
-        },
-        {
           "id": "aOpCsPoE026"
         },
         {
-          "id": "aOpCsPoE027"
-        },
-        {
-          "id": "aOpCsPoE028"
-        },
-        {
-          "id": "aOpCsPoE029"
-        },
-        {
-          "id": "aOpCsPoE030"
-        },
-        {
-          "id": "aOpCsPoE031"
-        },
-        {
-          "id": "aOpCsPoE032"
-        },
-        {
-          "id": "aOpCsPoE033"
-        },
-        {
-          "id": "aOpCsPoE034"
-        },
-        {
-          "id": "aOpCsPoE035"
-        },
-        {
-          "id": "aOpCsPoE036"
+          "id": "aOpCsPoE025"
         }
       ],
       "sharing": {
@@ -53098,43 +53214,55 @@
       },
       "options": [
         {
+          "id": "aOpFcIn0002"
+        },
+        {
           "id": "gZFnennUzZe"
+        },
+        {
+          "id": "aOpFiVect00"
         },
         {
           "id": "cddGs497JF8"
         },
         {
-          "id": "pnP04RgEktl"
-        },
-        {
-          "id": "JtbaEN86ozX"
-        },
-        {
-          "id": "vh5PrfLgR2Z"
-        },
-        {
-          "id": "uLIidDqHVTo"
-        },
-        {
-          "id": "WFwqQBEyGIU"
-        },
-        {
-          "id": "aOpFcIn0001"
-        },
-        {
-          "id": "aOpFcIn0002"
-        },
-        {
-          "id": "aOpFcIn0003"
+          "id": "aOpFcIn0005"
         },
         {
           "id": "aOpFcIn0004"
         },
         {
-          "id": "aOpFcIn0005"
+          "id": "aOpFiSumi00"
+        },
+        {
+          "id": "pnP04RgEktl"
+        },
+        {
+          "id": "WFwqQBEyGIU"
+        },
+        {
+          "id": "JtbaEN86ozX"
+        },
+        {
+          "id": "aOpFiFlud00"
+        },
+        {
+          "id": "aOpFcIn0003"
+        },
+        {
+          "id": "vh5PrfLgR2Z"
         },
         {
           "id": "aOpFcIn0006"
+        },
+        {
+          "id": "aOpFcIn0001"
+        },
+        {
+          "id": "uLIidDqHVTo"
+        },
+        {
+          "id": "aOpFiActel0"
         }
       ],
       "valueType": "TEXT",
@@ -53177,13 +53305,13 @@
       },
       "options": [
         {
+          "id": "aOpFcBitBth"
+        },
+        {
           "id": "Z3hJ8n6g3or"
         },
         {
           "id": "hWPguDwdQcF"
-        },
-        {
-          "id": "aOpFcBitBth"
         }
       ],
       "valueType": "TEXT",
@@ -53220,13 +53348,13 @@
       },
       "options": [
         {
+          "id": "aOpFcRstBth"
+        },
+        {
           "id": "PrZySbbtWG2"
         },
         {
           "id": "nvdkBMO8zkj"
-        },
-        {
-          "id": "aOpFcRstBth"
         }
       ],
       "valueType": "TEXT",
@@ -53264,10 +53392,19 @@
       },
       "options": [
         {
-          "id": "sjdkJtfkSHm"
+          "id": "aOpFcGeo004"
         },
         {
-          "id": "K693zzQDUbz"
+          "id": "aOpFcGeo002"
+        },
+        {
+          "id": "aOpFcGeo007"
+        },
+        {
+          "id": "aOpFcGeo003"
+        },
+        {
+          "id": "sjdkJtfkSHm"
         },
         {
           "id": "QLsmQh99HWU"
@@ -53276,25 +53413,16 @@
           "id": "aOpFcGeo001"
         },
         {
-          "id": "aOpFcGeo002"
-        },
-        {
-          "id": "aOpFcGeo003"
-        },
-        {
-          "id": "aOpFcGeo004"
+          "id": "K693zzQDUbz"
         },
         {
           "id": "aOpFcGeo005"
         },
         {
-          "id": "aOpFcGeo006"
-        },
-        {
-          "id": "aOpFcGeo007"
-        },
-        {
           "id": "aOpFcGeo008"
+        },
+        {
+          "id": "aOpFcGeo006"
         }
       ],
       "valueType": "TEXT",
@@ -53334,10 +53462,10 @@
           "id": "Pq9VEbf9cWN"
         },
         {
-          "id": "SVUSI9YfLO1"
+          "id": "wQBk5gjWnuZ"
         },
         {
-          "id": "wQBk5gjWnuZ"
+          "id": "SVUSI9YfLO1"
         }
       ],
       "valueType": "TEXT",
@@ -53384,10 +53512,10 @@
           "id": "Hy7hgoP9Eqm"
         },
         {
-          "id": "QZ9C1dvUzVJ"
+          "id": "jO5h7Gc2VjR"
         },
         {
-          "id": "jO5h7Gc2VjR"
+          "id": "QZ9C1dvUzVJ"
         }
       ],
       "valueType": "TEXT",
@@ -53431,13 +53559,13 @@
       },
       "options": [
         {
-          "id": "MyWspCTrdMR"
-        },
-        {
           "id": "A0HIqi0r9kl"
         },
         {
           "id": "mB5zsxp4YlM"
+        },
+        {
+          "id": "MyWspCTrdMR"
         }
       ],
       "valueType": "TEXT",
@@ -53483,13 +53611,13 @@
           "id": "aOpFcRsn002"
         },
         {
-          "id": "aOpFcRsn003"
-        },
-        {
           "id": "aOpFcRsn004"
         },
         {
           "id": "aOpFcRsn005"
+        },
+        {
+          "id": "aOpFcRsn003"
         }
       ],
       "attributeValues": []
@@ -53531,31 +53659,73 @@
       },
       "options": [
         {
-          "id": "aOpFcVS0001"
+          "id": "aOpFvAeAegy"
+        },
+        {
+          "id": "aOpFvAeAlbo"
+        },
+        {
+          "id": "aOpFvAeMcin"
+        },
+        {
+          "id": "aOpFvAeVitt"
         },
         {
           "id": "aOpFcVS0002"
         },
         {
-          "id": "aOpFcVS0003"
-        },
-        {
-          "id": "aOpFcVS0004"
+          "id": "aOpFvAnColu"
         },
         {
           "id": "aOpFcVS0005"
         },
         {
+          "id": "aOpFcVS0003"
+        },
+        {
+          "id": "aOpFvAnFunL"
+        },
+        {
+          "id": "aOpFvAnGamL"
+        },
+        {
+          "id": "aOpFcVS0001"
+        },
+        {
+          "id": "aOpFvAnLees"
+        },
+        {
+          "id": "aOpFcVS0004"
+        },
+        {
+          "id": "aOpFvAnPare"
+        },
+        {
           "id": "aOpFcVS0006"
+        },
+        {
+          "id": "aOpFvAnRivu"
         },
         {
           "id": "aOpFcVS0007"
         },
         {
-          "id": "aOpFcVS0008"
+          "id": "aOpFvCxMode"
+        },
+        {
+          "id": "aOpFvCxQuin"
+        },
+        {
+          "id": "aOpFvCxVans"
+        },
+        {
+          "id": "aOpFvMaAfri"
         },
         {
           "id": "aOpFcVS0009"
+        },
+        {
+          "id": "aOpFcVS0008"
         },
         {
           "id": "aOpFcVS0010"
@@ -53600,25 +53770,28 @@
       },
       "options": [
         {
-          "id": "aOpFcIC0001"
-        },
-        {
           "id": "aOpFcIC0002"
         },
         {
-          "id": "aOpFcIC0003"
-        },
-        {
-          "id": "aOpFcIC0004"
+          "id": "aOpFcMetaD0"
         },
         {
           "id": "aOpFcIC0005"
         },
         {
-          "id": "aOpFcIC0006"
+          "id": "aOpFcIC0004"
+        },
+        {
+          "id": "aOpFcIC0003"
         },
         {
           "id": "aOpFcIC0007"
+        },
+        {
+          "id": "aOpFcIC0001"
+        },
+        {
+          "id": "aOpFcIC0006"
         }
       ],
       "attributeValues": []
@@ -53660,7 +53833,7 @@
       },
       "options": [
         {
-          "id": "aOpFcRS0001"
+          "id": "aOpFcRS0004"
         },
         {
           "id": "aOpFcRS0002"
@@ -53669,7 +53842,7 @@
           "id": "aOpFcRS0003"
         },
         {
-          "id": "aOpFcRS0004"
+          "id": "aOpFcRS0001"
         }
       ],
       "attributeValues": []
@@ -53711,31 +53884,31 @@
       },
       "options": [
         {
-          "id": "aOpFcSM0001"
-        },
-        {
           "id": "aOpFcSM0002"
-        },
-        {
-          "id": "aOpFcSM0003"
-        },
-        {
-          "id": "aOpFcSM0004"
-        },
-        {
-          "id": "aOpFcSM0005"
         },
         {
           "id": "aOpFcSM0006"
         },
         {
-          "id": "aOpFcSM0007"
+          "id": "aOpFcSM0005"
+        },
+        {
+          "id": "aOpFcSM0003"
         },
         {
           "id": "aOpFcSM0008"
         },
         {
           "id": "aOpFcSM0009"
+        },
+        {
+          "id": "aOpFcSM0007"
+        },
+        {
+          "id": "aOpFcSM0004"
+        },
+        {
+          "id": "aOpFcSM0001"
         }
       ],
       "attributeValues": []
@@ -53889,7 +54062,7 @@
       "created": "2024-11-19T08:16:15.170",
       "lastUpdated": "2024-11-19T09:03:39.882",
       "programStage": {
-        "id": "hYyB7FUS5eR"
+        "id": "aPsCsTrip01"
       },
       "dataElement": {
         "id": "qpp5fp1RVaX"
@@ -54226,25 +54399,6 @@
       "skipSynchronization": false,
       "skipAnalytics": false,
       "id": "lwIqsCG0JeT"
-    },
-    {
-      "created": "2024-11-19T08:16:15.169",
-      "lastUpdated": "2024-11-19T09:03:39.881",
-      "programStage": {
-        "id": "hYyB7FUS5eR"
-      },
-      "dataElement": {
-        "id": "ObiXORrILyV"
-      },
-      "compulsory": true,
-      "allowProvidedElsewhere": false,
-      "sortOrder": 25,
-      "displayInReports": false,
-      "allowFutureDate": false,
-      "renderOptionsAsRadio": false,
-      "skipSynchronization": false,
-      "skipAnalytics": false,
-      "id": "YS61K7jlWjz"
     },
     {
       "created": "2024-11-19T08:16:15.174",
@@ -54790,7 +54944,7 @@
       "compulsory": true,
       "allowProvidedElsewhere": false,
       "sortOrder": 0,
-      "displayInReports": false,
+      "displayInReports": true,
       "allowFutureDate": false,
       "renderOptionsAsRadio": false,
       "skipSynchronization": false,
@@ -54872,25 +55026,6 @@
       "skipSynchronization": false,
       "skipAnalytics": false,
       "id": "ujP6gKTPQuH"
-    },
-    {
-      "created": "2024-11-19T08:16:15.167",
-      "lastUpdated": "2024-11-19T09:03:39.881",
-      "programStage": {
-        "id": "hYyB7FUS5eR"
-      },
-      "dataElement": {
-        "id": "S6uZEpdNh8o"
-      },
-      "compulsory": false,
-      "allowProvidedElsewhere": false,
-      "sortOrder": 41,
-      "displayInReports": false,
-      "allowFutureDate": false,
-      "renderOptionsAsRadio": false,
-      "skipSynchronization": false,
-      "skipAnalytics": false,
-      "id": "HBzgLORYPJN"
     },
     {
       "created": "2024-11-19T08:16:15.173",
@@ -55162,7 +55297,7 @@
       "created": "2024-11-19T08:16:15.167",
       "lastUpdated": "2024-11-19T09:03:39.881",
       "programStage": {
-        "id": "hYyB7FUS5eR"
+        "id": "aPsCsTrip01"
       },
       "dataElement": {
         "id": "B1zbtdPXMRk"
@@ -55486,7 +55621,7 @@
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "programStage": {
-        "id": "hYyB7FUS5eR"
+        "id": "aPsCsTrip01"
       },
       "dataElement": {
         "id": "aDeCsPoE001"
@@ -56252,7 +56387,9 @@
       "id": "mI3HmNBrh2E",
       "trackedEntityAttribute": {
         "id": "LxWKvEYcc8J"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56266,7 +56403,8 @@
         "id": "ObiXORrILyV"
       },
       "data": "V{event_date}",
-      "id": "YwFXP6H8tMF"
+      "id": "YwFXP6H8tMF",
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56276,11 +56414,12 @@
         "id": "woDbRbosGCn"
       },
       "programRuleActionType": "ASSIGN",
-      "data": "d2:yearsBetween(A{dateofbirth}, V{current_date})",
+      "data": "d2:yearsBetween(A{MAL-CS- dateofbirth}, V{current_date})",
       "id": "xigvcIQrAY5",
       "trackedEntityAttribute": {
         "id": "B6TnnFMgmCk"
-      }
+      },
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56293,8 +56432,9 @@
       "dataElement": {
         "id": "kJiPLxGq2yI"
       },
-      "data": "d2:daysBetween(#{MAL-CS- symptom_onset_date},V{event_date})",
-      "id": "ZUCIdgghTWL"
+      "data": "d2:daysBetween(#{MAL-CS- symptom_onset_date}, V{event_date})",
+      "id": "ZUCIdgghTWL",
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56307,8 +56447,9 @@
       "dataElement": {
         "id": "KA6RY4BB41F"
       },
-      "content": "The number of residents in the household who slept under a net the previous night should be <= the number of residents in the household",
-      "id": "ZRWFj3lbeH1"
+      "content": "The number of residents who slept under an insecticide-treated net should be ≤ the number of residents in the household",
+      "id": "ZRWFj3lbeH1",
+      "data": "''"
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56322,7 +56463,8 @@
         "id": "ObiXORrILyV"
       },
       "data": "#{MAL-CS- Diagnosis_date_previous}",
-      "id": "hhGmQePUCS4"
+      "id": "hhGmQePUCS4",
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.083",
@@ -56335,7 +56477,9 @@
       "dataElement": {
         "id": "JZw2d0yzmHB"
       },
-      "id": "CU4o7qWz9z3"
+      "id": "CU4o7qWz9z3",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56348,7 +56492,9 @@
       "programStageSection": {
         "id": "zcWv1nfn0WA"
       },
-      "id": "WdVxv4pUm1G"
+      "id": "WdVxv4pUm1G",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56364,7 +56510,9 @@
       "option": {
         "id": "cjJePkkD4h8"
       },
-      "id": "Z39jOn64bf8"
+      "id": "Z39jOn64bf8",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.083",
@@ -56378,7 +56526,8 @@
         "id": "fazCI2ygYkq"
       },
       "data": "#{MAL-CS- DetectionSettingNewestDiagnosis}",
-      "id": "A42FxZlS70G"
+      "id": "A42FxZlS70G",
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56391,19 +56540,9 @@
       "programStageSection": {
         "id": "E79w7yJ23cI"
       },
-      "id": "izAV2aV8F8O"
-    },
-    {
-      "created": "2024-11-19T08:16:17.083",
-      "lastUpdated": "2024-11-19T08:16:17.083",
-      "translations": [],
-      "programRule": {
-        "id": "DrYcwLbT2il"
-      },
-      "programRuleActionType": "ASSIGN",
-      "content": "#{MAL-CS- days_with_symptoms}",
-      "data": "d2:daysBetween(#{MAL-CS- symptom_onset_date},V{event_date})",
-      "id": "HIsKFKlAEyr"
+      "id": "izAV2aV8F8O",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56416,7 +56555,9 @@
       "dataElement": {
         "id": "qpp5fp1RVaX"
       },
-      "id": "P7iOpdCfgTH"
+      "id": "P7iOpdCfgTH",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56429,7 +56570,9 @@
       "dataElement": {
         "id": "f623C5LloqV"
       },
-      "id": "TMz6BBTVliZ"
+      "id": "TMz6BBTVliZ",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56442,7 +56585,9 @@
       "dataElement": {
         "id": "B1zbtdPXMRk"
       },
-      "id": "P5gGkUftg1a"
+      "id": "P5gGkUftg1a",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56456,7 +56601,8 @@
         "id": "qxWAgIAfZAh"
       },
       "content": "The number of residents positive for malaria should be <= the number of residents tested for malaria",
-      "id": "uJ39dKuMI2D"
+      "id": "uJ39dKuMI2D",
+      "data": "''"
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56469,7 +56615,9 @@
       "dataElement": {
         "id": "kwv9fXr7gbj"
       },
-      "id": "gtS3bPAXR9Q"
+      "id": "gtS3bPAXR9Q",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56482,7 +56630,9 @@
       "dataElement": {
         "id": "f9xYwUwrHq9"
       },
-      "id": "PhLVvVpI9PY"
+      "id": "PhLVvVpI9PY",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56495,7 +56645,9 @@
       "id": "SgSxGbuVNvA",
       "trackedEntityAttribute": {
         "id": "sPDKWSQ2vKQ"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.083",
@@ -56509,7 +56661,8 @@
         "id": "vGxpKVMkmaW"
       },
       "content": "You must select a malaria species if you have used a method to confirm the diagnosis",
-      "id": "Ign5a9rfcQW"
+      "id": "Ign5a9rfcQW",
+      "data": "''"
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56523,7 +56676,8 @@
         "id": "ObiXORrILyV"
       },
       "data": "#{MAL-CS- Diagnosis_date_previous}",
-      "id": "RvsUTOQa65t"
+      "id": "RvsUTOQa65t",
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56536,7 +56690,9 @@
       "programStageSection": {
         "id": "QxS39WqFDZk"
       },
-      "id": "SIAVhcJL8Jh"
+      "id": "SIAVhcJL8Jh",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56550,7 +56706,8 @@
         "id": "fPbtS7glDT2"
       },
       "data": "V{current_date}",
-      "id": "iHx2T5mr7gU"
+      "id": "iHx2T5mr7gU",
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56563,7 +56720,9 @@
       "dataElement": {
         "id": "LCxi1dciA1C"
       },
-      "id": "hydJoj7Uw07"
+      "id": "hydJoj7Uw07",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.083",
@@ -56577,7 +56736,8 @@
         "id": "YEpmDm1I01R"
       },
       "data": "d2:addDays(V{event_date}, #{MAL-CS- minus_days_with_symptoms})",
-      "id": "GOE8e5rbMKr"
+      "id": "GOE8e5rbMKr",
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56590,7 +56750,9 @@
       "dataElement": {
         "id": "FxYWTORW4mT"
       },
-      "id": "WpYyV1Y1C9i"
+      "id": "WpYyV1Y1C9i",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56603,7 +56765,9 @@
       "programStageSection": {
         "id": "gMEJs32QLMJ"
       },
-      "id": "dpkltQnIG41"
+      "id": "dpkltQnIG41",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56629,7 +56793,9 @@
       "dataElement": {
         "id": "Wwu7UAt7bZW"
       },
-      "id": "ZKdE7lCwdAG"
+      "id": "ZKdE7lCwdAG",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.083",
@@ -56642,7 +56808,9 @@
       "dataElement": {
         "id": "SI1D9IfXiI4"
       },
-      "id": "CNhp0D10wnx"
+      "id": "CNhp0D10wnx",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56655,7 +56823,9 @@
       "dataElement": {
         "id": "eYOHoeSizJk"
       },
-      "id": "m6vTDxjG4E7"
+      "id": "m6vTDxjG4E7",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.083",
@@ -56668,7 +56838,9 @@
       "dataElement": {
         "id": "vGxpKVMkmaW"
       },
-      "id": "ECpnbRJe1RP"
+      "id": "ECpnbRJe1RP",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56681,7 +56853,9 @@
       "dataElement": {
         "id": "Oc9Y7jvdU2g"
       },
-      "id": "j8NuNXxmIWQ"
+      "id": "j8NuNXxmIWQ",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56694,7 +56868,9 @@
       "dataElement": {
         "id": "zFiMMpGyBgr"
       },
-      "id": "pSZf4qeyzcu"
+      "id": "pSZf4qeyzcu",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56708,7 +56884,8 @@
         "id": "MKMyvXshCdB"
       },
       "data": "#{MAL-CS- Admitted_previous}",
-      "id": "OcocyFmdJcZ"
+      "id": "OcocyFmdJcZ",
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56724,7 +56901,9 @@
       "programStageSection": {
         "id": "jnQ7KCeXANy"
       },
-      "id": "kLr1cdmjX9N"
+      "id": "kLr1cdmjX9N",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.083",
@@ -56737,7 +56916,9 @@
       "dataElement": {
         "id": "voV7EhjhyJ3"
       },
-      "id": "D8txpQIPmUc"
+      "id": "D8txpQIPmUc",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56764,7 +56945,8 @@
         "id": "y57kkdyw35d"
       },
       "content": "The number of residents tested for malaria should be <= the number of residents in the household",
-      "id": "e5U1qKGFzcc"
+      "id": "e5U1qKGFzcc",
+      "data": "''"
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56780,7 +56962,9 @@
       "option": {
         "id": "tzdyRUafs1l"
       },
-      "id": "Y38ekb1xxFD"
+      "id": "Y38ekb1xxFD",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.083",
@@ -56793,7 +56977,9 @@
       "dataElement": {
         "id": "BRNQ61bbt28"
       },
-      "id": "Cszo3PvBOsq"
+      "id": "Cszo3PvBOsq",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56806,7 +56992,9 @@
       "dataElement": {
         "id": "mw2Rso4RHEF"
       },
-      "id": "uIoXqmhhjYi"
+      "id": "uIoXqmhhjYi",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56819,7 +57007,9 @@
       "dataElement": {
         "id": "fazCI2ygYkq"
       },
-      "id": "djuDqDHBuDM"
+      "id": "djuDqDHBuDM",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56832,7 +57022,9 @@
       "dataElement": {
         "id": "xTeHON9Jisk"
       },
-      "id": "nL32T2sLd9G"
+      "id": "nL32T2sLd9G",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56845,7 +57037,9 @@
       "id": "f9B6OgcsICY",
       "trackedEntityAttribute": {
         "id": "sPDKWSQ2vKQ"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56859,7 +57053,8 @@
         "id": "vGxpKVMkmaW"
       },
       "data": "#{MAL-CS- MalariaSpecies}",
-      "id": "SAJWGPbTFEt"
+      "id": "SAJWGPbTFEt",
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56872,7 +57067,9 @@
       "dataElement": {
         "id": "JBBAwCahDQ3"
       },
-      "id": "f0SAJbjUgKR"
+      "id": "f0SAJbjUgKR",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56885,7 +57082,9 @@
       "dataElement": {
         "id": "J4fIuC5ZLsU"
       },
-      "id": "LYAvNLmEUop"
+      "id": "LYAvNLmEUop",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56898,7 +57097,9 @@
       "dataElement": {
         "id": "veWOag0p9n2"
       },
-      "id": "pp5WMAYY0uH"
+      "id": "pp5WMAYY0uH",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56911,8 +57112,9 @@
       "dataElement": {
         "id": "uPNwmZl8Clb"
       },
-      "content": "The number of residents in the household who own a bed net should be <= the number of residents in the household",
-      "id": "l71jGMW1AOK"
+      "content": "Number of insecticide-treated nets should be ≤ number of residents in the household",
+      "id": "l71jGMW1AOK",
+      "data": "''"
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56939,7 +57141,8 @@
         "id": "YEpmDm1I01R"
       },
       "content": "Symptom onset date should not be greater than the date of diagnosis",
-      "id": "ndWZWfq48Ch"
+      "id": "ndWZWfq48Ch",
+      "data": "''"
     },
     {
       "created": "2024-11-19T08:16:17.083",
@@ -56952,7 +57155,9 @@
       "dataElement": {
         "id": "Th6dW4kwZji"
       },
-      "id": "D8z3W4KnxDx"
+      "id": "D8z3W4KnxDx",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56965,7 +57170,9 @@
       "dataElement": {
         "id": "Urz28endlF6"
       },
-      "id": "ZCXu9NmOfbZ"
+      "id": "ZCXu9NmOfbZ",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -56990,7 +57197,9 @@
       "dataElement": {
         "id": "JndDE3YbCEB"
       },
-      "id": "nNsURGeslZ7"
+      "id": "nNsURGeslZ7",
+      "data": null,
+      "content": null
     },
     {
       "id": "aAcCsHidFoc",
@@ -57003,7 +57212,9 @@
       "programRuleActionType": "HIDEPROGRAMSTAGE",
       "programStage": {
         "id": "KwrBvn1EJT3"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "id": "aAcCsHidTrv",
@@ -57016,7 +57227,9 @@
       "programRuleActionType": "HIDEPROGRAMSTAGE",
       "programStage": {
         "id": "aPsCsTrip01"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "id": "aAcTrInFa01",
@@ -57029,7 +57242,9 @@
       "programRuleActionType": "HIDEFIELD",
       "dataElement": {
         "id": "f9xYwUwrHq9"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "id": "aAcTrInFa02",
@@ -57042,7 +57257,9 @@
       "programRuleActionType": "HIDEFIELD",
       "dataElement": {
         "id": "kwv9fXr7gbj"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "id": "aAcTrInFa03",
@@ -57055,7 +57272,9 @@
       "programRuleActionType": "HIDEFIELD",
       "dataElement": {
         "id": "JZw2d0yzmHB"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "id": "aAcTrInFa04",
@@ -57068,7 +57287,9 @@
       "programRuleActionType": "HIDEFIELD",
       "dataElement": {
         "id": "JBBAwCahDQ3"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "id": "aAcTrInFa05",
@@ -57081,7 +57302,9 @@
       "programRuleActionType": "HIDEFIELD",
       "dataElement": {
         "id": "mw2Rso4RHEF"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "id": "aAcTrOuFa01",
@@ -57094,7 +57317,9 @@
       "programRuleActionType": "HIDEFIELD",
       "dataElement": {
         "id": "SI1D9IfXiI4"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "id": "aAcTrOuFa02",
@@ -57107,7 +57332,9 @@
       "programRuleActionType": "HIDEFIELD",
       "dataElement": {
         "id": "eYOHoeSizJk"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "id": "aAcTrOuFa03",
@@ -57120,7 +57347,9 @@
       "programRuleActionType": "HIDEFIELD",
       "dataElement": {
         "id": "Oc9Y7jvdU2g"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "id": "aAcTrOuFa04",
@@ -57133,7 +57362,9 @@
       "programRuleActionType": "HIDEFIELD",
       "dataElement": {
         "id": "BRNQ61bbt28"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "id": "aAcCsAgeMax",
@@ -57147,7 +57378,8 @@
       "content": "Age cannot exceed 120 years. Please verify date of birth.",
       "trackedEntityAttribute": {
         "id": "B6TnnFMgmCk"
-      }
+      },
+      "data": "''"
     },
     {
       "id": "aAcCsTmpRng",
@@ -57158,10 +57390,11 @@
         "id": "aPrCsTmpRng"
       },
       "programRuleActionType": "SHOWWARNING",
-      "content": "Temperature value seems unusual (expected 30–45 °C). Verify entry.",
+      "content": "Temperature value seems unusual (expected 35–42 °C). Verify entry.",
       "dataElement": {
         "id": "J7hdx5FCJvG"
-      }
+      },
+      "data": "''"
     },
     {
       "id": "aAcCsSymptD",
@@ -57175,7 +57408,8 @@
       "content": "Days with symptoms exceeds 365 — verify entry.",
       "dataElement": {
         "id": "kJiPLxGq2yI"
-      }
+      },
+      "data": "''"
     },
     {
       "id": "aAcCsNotDat",
@@ -57189,7 +57423,8 @@
       "content": "Notification date cannot be before diagnosis date.",
       "dataElement": {
         "id": "fPbtS7glDT2"
-      }
+      },
+      "data": "''"
     },
     {
       "id": "aAcCsAgeOrD",
@@ -57203,7 +57438,8 @@
       "content": "Provide either date of birth or age (years). Exact date of birth may not always be known.",
       "trackedEntityAttribute": {
         "id": "B6TnnFMgmCk"
-      }
+      },
+      "data": "''"
     },
     {
       "id": "aAcCsOccOth",
@@ -57216,7 +57452,9 @@
       "programRuleActionType": "HIDEFIELD",
       "trackedEntityAttribute": {
         "id": "aTeaCsOccO1"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "id": "aAcCsHidMDA",
@@ -57229,7 +57467,9 @@
       "programRuleActionType": "HIDEFIELD",
       "dataElement": {
         "id": "aDeCsMDA003"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "id": "aAcCsHidPoE",
@@ -57242,7 +57482,9 @@
       "programRuleActionType": "HIDEFIELD",
       "dataElement": {
         "id": "aDeCsPoE001"
-      }
+      },
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.083",
@@ -57256,7 +57498,8 @@
         "id": "jhoCqSTA2QB"
       },
       "data": "true",
-      "id": "GrYpyC02zNT"
+      "id": "GrYpyC02zNT",
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -57303,7 +57546,9 @@
       "dataElement": {
         "id": "ehBd9cR5bq4"
       },
-      "id": "vzBu0p0ehSo"
+      "id": "vzBu0p0ehSo",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -57316,7 +57561,9 @@
       "dataElement": {
         "id": "UFTvUJIMiH0"
       },
-      "id": "sURe45WdZP2"
+      "id": "sURe45WdZP2",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -57342,7 +57589,8 @@
         "id": "dbMsAGvictz"
       },
       "data": "true",
-      "id": "giT4BvmhiDy"
+      "id": "giT4BvmhiDy",
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -57356,7 +57604,8 @@
         "id": "V1OnhZYfSa2"
       },
       "data": "#{MAL-FOCI- Previous Focus Classification}",
-      "id": "JyUlX2Sjaax"
+      "id": "JyUlX2Sjaax",
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -57369,7 +57618,9 @@
       "programStageSection": {
         "id": "Qote2mLv050"
       },
-      "id": "aDzf0kMpBNx"
+      "id": "aDzf0kMpBNx",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -57382,7 +57633,9 @@
       "programStageSection": {
         "id": "qztxH6oWo2T"
       },
-      "id": "c2pf1CHqiaj"
+      "id": "c2pf1CHqiaj",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -57396,7 +57649,8 @@
         "id": "Ah29MGrnVjJ"
       },
       "data": "#{MAL-FOCI- date_of_classification_previous}",
-      "id": "gaEtbnbub26"
+      "id": "gaEtbnbub26",
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -57409,7 +57663,9 @@
       "dataElement": {
         "id": "jzksn7lA2ac"
       },
-      "id": "fPjrdxe1O32"
+      "id": "fPjrdxe1O32",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -57422,7 +57678,9 @@
       "dataElement": {
         "id": "gd8U1R3ALDA"
       },
-      "id": "PQarjqfA9rQ"
+      "id": "PQarjqfA9rQ",
+      "data": null,
+      "content": null
     },
     {
       "created": "2024-11-19T08:16:17.084",
@@ -57436,7 +57694,68 @@
         "id": "e6hRE1N1Fcc"
       },
       "data": "true",
-      "id": "YoMdvAGhHtC"
+      "id": "YoMdvAGhHtC",
+      "content": null
+    },
+    {
+      "id": "aAcCsWgtRng",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "programRuleActionType": "SHOWWARNING",
+      "programRule": {
+        "id": "aPrCsWgtRng"
+      },
+      "dataElement": {
+        "id": "JINgGHgqzSN"
+      },
+      "content": "Weight value seems unusual (expected 1–250 kg). Verify entry.",
+      "data": "''"
+    },
+    {
+      "id": "aAcTrInFa06",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "programRule": {
+        "id": "aPrCsTripIn"
+      },
+      "programRuleActionType": "HIDEFIELD",
+      "dataElement": {
+        "id": "B1zbtdPXMRk"
+      },
+      "data": null,
+      "content": null
+    },
+    {
+      "id": "aAcTrInFa07",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "programRule": {
+        "id": "aPrCsTripIn"
+      },
+      "programRuleActionType": "HIDEFIELD",
+      "dataElement": {
+        "id": "aDeCsPoE001"
+      },
+      "data": null,
+      "content": null
+    },
+    {
+      "id": "aAcTrOuFa05",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "programRule": {
+        "id": "aPrCsTripOu"
+      },
+      "programRuleActionType": "HIDEFIELD",
+      "dataElement": {
+        "id": "qpp5fp1RVaX"
+      },
+      "data": null,
+      "content": null
     }
   ],
   "programTrackedEntityAttributes": [
@@ -57479,9 +57798,9 @@
       "program": {
         "id": "qDkgAbB5Jlk"
       },
-      "displayInList": false,
+      "displayInList": true,
       "sortOrder": 3,
-      "mandatory": false,
+      "mandatory": true,
       "renderOptionsAsRadio": false,
       "searchable": true,
       "trackedEntityAttribute": {
@@ -57497,7 +57816,7 @@
       },
       "displayInList": true,
       "sortOrder": 4,
-      "mandatory": false,
+      "mandatory": true,
       "renderOptionsAsRadio": false,
       "searchable": true,
       "trackedEntityAttribute": {
@@ -57513,27 +57832,11 @@
       },
       "displayInList": true,
       "sortOrder": 5,
-      "mandatory": true,
-      "renderOptionsAsRadio": false,
-      "searchable": false,
-      "trackedEntityAttribute": {
-        "id": "NI0QRzJvQ0k"
-      }
-    },
-    {
-      "id": "gRpOC8DvkgW",
-      "created": "2024-11-19T08:16:12.300",
-      "lastUpdated": "2024-11-19T09:51:35.167",
-      "program": {
-        "id": "qDkgAbB5Jlk"
-      },
-      "displayInList": false,
-      "sortOrder": 6,
       "mandatory": false,
       "renderOptionsAsRadio": false,
       "searchable": false,
       "trackedEntityAttribute": {
-        "id": "Z1rLc1rVHK8"
+        "id": "NI0QRzJvQ0k"
       }
     },
     {
@@ -57559,7 +57862,7 @@
       "program": {
         "id": "qDkgAbB5Jlk"
       },
-      "displayInList": false,
+      "displayInList": true,
       "sortOrder": 8,
       "mandatory": true,
       "renderOptionsAsRadio": false,
@@ -57687,45 +57990,13 @@
       "program": {
         "id": "qDkgAbB5Jlk"
       },
-      "displayInList": false,
+      "displayInList": true,
       "sortOrder": 16,
       "mandatory": false,
       "renderOptionsAsRadio": false,
       "searchable": false,
       "trackedEntityAttribute": {
         "id": "fctSQp5nAYl"
-      }
-    },
-    {
-      "id": "s3T59kHbYua",
-      "created": "2024-11-19T08:16:12.300",
-      "lastUpdated": "2024-11-19T09:51:35.168",
-      "program": {
-        "id": "qDkgAbB5Jlk"
-      },
-      "displayInList": false,
-      "sortOrder": 17,
-      "mandatory": false,
-      "renderOptionsAsRadio": false,
-      "searchable": false,
-      "trackedEntityAttribute": {
-        "id": "YCKldfKePsC"
-      }
-    },
-    {
-      "id": "KZlMEf2AFs9",
-      "created": "2024-11-19T08:16:12.300",
-      "lastUpdated": "2024-11-19T09:51:35.168",
-      "program": {
-        "id": "qDkgAbB5Jlk"
-      },
-      "displayInList": false,
-      "sortOrder": 18,
-      "mandatory": false,
-      "renderOptionsAsRadio": false,
-      "searchable": false,
-      "trackedEntityAttribute": {
-        "id": "uLvB95ZxIUL"
       }
     },
     {
@@ -57792,6 +58063,22 @@
       "id": "Uzn7V6gNCdz",
       "trackedEntityAttribute": {
         "id": "K9innmM1nuW"
+      }
+    },
+    {
+      "id": "aPteaCsMdNm",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "program": {
+        "id": "qDkgAbB5Jlk"
+      },
+      "displayInList": true,
+      "sortOrder": 3,
+      "mandatory": false,
+      "renderOptionsAsRadio": false,
+      "searchable": true,
+      "trackedEntityAttribute": {
+        "id": "aTeaCsMidNm"
       }
     }
   ],
@@ -58980,6 +59267,38 @@
       "id": "DwjOWdupznF",
       "programRuleVariableSourceType": "DATAELEMENT_PREVIOUS_EVENT",
       "valueType": "DATE"
+    },
+    {
+      "id": "aPrvCsWtNum",
+      "name": "MAL-CS- Weight",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "useCodeForOptionSet": false,
+      "program": {
+        "id": "qDkgAbB5Jlk"
+      },
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM",
+      "valueType": "INTEGER_POSITIVE",
+      "dataElement": {
+        "id": "JINgGHgqzSN"
+      }
+    },
+    {
+      "id": "aPrvCsFnlCl",
+      "name": "MAL-CS- FinalClassification",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "useCodeForOptionSet": false,
+      "program": {
+        "id": "qDkgAbB5Jlk"
+      },
+      "programRuleVariableSourceType": "DATAELEMENT_NEWEST_EVENT_PROGRAM",
+      "valueType": "TEXT",
+      "dataElement": {
+        "id": "y3CG06h1Clh"
+      }
     }
   ],
   "options": [
@@ -59448,7 +59767,7 @@
       "optionSet": {
         "id": "FcJkStOMubb"
       },
-      "sortOrder": 2,
+      "sortOrder": 0,
       "id": "zhcSwzb5iBx",
       "attributeValues": []
     },
@@ -59728,7 +60047,7 @@
       "optionSet": {
         "id": "XawHdgVomWy"
       },
-      "sortOrder": 0,
+      "sortOrder": 2,
       "id": "WGABqbFshO0",
       "attributeValues": []
     },
@@ -59741,7 +60060,7 @@
       "optionSet": {
         "id": "FcJkStOMubb"
       },
-      "sortOrder": 0,
+      "sortOrder": 3,
       "id": "Jb9odEvyDPV",
       "attributeValues": []
     },
@@ -59804,7 +60123,7 @@
       "optionSet": {
         "id": "nIhvUns2noK"
       },
-      "sortOrder": 5,
+      "sortOrder": 13,
       "id": "PDzpnKM3Vsj",
       "attributeValues": []
     },
@@ -59857,7 +60176,7 @@
       "optionSet": {
         "id": "nIhvUns2noK"
       },
-      "sortOrder": 0,
+      "sortOrder": 4,
       "id": "rrIT8BcZ006",
       "attributeValues": []
     },
@@ -59876,7 +60195,7 @@
       "optionSet": {
         "id": "iK4Z97ghd0J"
       },
-      "sortOrder": 1,
+      "sortOrder": 2,
       "id": "pqr1wiQtHYA",
       "attributeValues": []
     },
@@ -59928,7 +60247,7 @@
       "optionSet": {
         "id": "nIhvUns2noK"
       },
-      "sortOrder": 9,
+      "sortOrder": 1,
       "id": "c4InhPUkdwr",
       "attributeValues": []
     },
@@ -60607,7 +60926,7 @@
       "optionSet": {
         "id": "ynHtyLDVeJO"
       },
-      "sortOrder": 38,
+      "sortOrder": 39,
       "id": "hYinhh33Smb",
       "attributeValues": []
     },
@@ -60719,7 +61038,7 @@
       "optionSet": {
         "id": "HB33RvLvVZe"
       },
-      "sortOrder": 12,
+      "sortOrder": 11,
       "id": "MSDa83iRAsb",
       "attributeValues": []
     },
@@ -60795,7 +61114,7 @@
       "optionSet": {
         "id": "XawHdgVomWy"
       },
-      "sortOrder": 2,
+      "sortOrder": 0,
       "id": "LIwqxveI8iZ",
       "attributeValues": []
     },
@@ -60834,7 +61153,7 @@
       "optionSet": {
         "id": "ap4DkRRjUWi"
       },
-      "sortOrder": 0,
+      "sortOrder": 1,
       "id": "hEhl7FOtnR7",
       "attributeValues": []
     },
@@ -60894,7 +61213,7 @@
       "optionSet": {
         "id": "D9yTOOLGz0j"
       },
-      "sortOrder": 1,
+      "sortOrder": 2,
       "id": "fa1IdKtq4VX",
       "attributeValues": []
     },
@@ -61297,7 +61616,7 @@
       "optionSet": {
         "id": "HB33RvLvVZe"
       },
-      "sortOrder": 5,
+      "sortOrder": 4,
       "id": "YiifH4PiJw2",
       "attributeValues": []
     },
@@ -61404,7 +61723,7 @@
       "optionSet": {
         "id": "Frutvn1xgE2"
       },
-      "sortOrder": 6,
+      "sortOrder": 1,
       "id": "cC5xB0pYItb",
       "attributeValues": []
     },
@@ -61466,7 +61785,7 @@
       "optionSet": {
         "id": "D9yTOOLGz0j"
       },
-      "sortOrder": 2,
+      "sortOrder": 1,
       "id": "xod2M9f6Jgo",
       "attributeValues": []
     },
@@ -61614,7 +61933,7 @@
       "optionSet": {
         "id": "nIhvUns2noK"
       },
-      "sortOrder": 10,
+      "sortOrder": 0,
       "id": "N4NqCdtr1rg",
       "attributeValues": []
     },
@@ -61627,7 +61946,7 @@
       "optionSet": {
         "id": "HB33RvLvVZe"
       },
-      "sortOrder": 4,
+      "sortOrder": 3,
       "id": "cu5JcyQI9yj",
       "attributeValues": []
     },
@@ -62259,7 +62578,7 @@
       "optionSet": {
         "id": "ynHtyLDVeJO"
       },
-      "sortOrder": 236,
+      "sortOrder": 235,
       "id": "slJul3ojjA4",
       "attributeValues": []
     },
@@ -62340,7 +62659,7 @@
       "optionSet": {
         "id": "Frutvn1xgE2"
       },
-      "sortOrder": 0,
+      "sortOrder": 2,
       "id": "OXI2jTmPOfD",
       "attributeValues": []
     },
@@ -62970,7 +63289,7 @@
       "optionSet": {
         "id": "fKJZ2CiJSBM"
       },
-      "sortOrder": 1,
+      "sortOrder": 0,
       "id": "FRmCBnspuhB",
       "attributeValues": []
     },
@@ -63061,7 +63380,7 @@
       "optionSet": {
         "id": "FcJkStOMubb"
       },
-      "sortOrder": 3,
+      "sortOrder": 1,
       "id": "WRyNDeAEg4D",
       "attributeValues": []
     },
@@ -63259,7 +63578,7 @@
       "optionSet": {
         "id": "Frutvn1xgE2"
       },
-      "sortOrder": 4,
+      "sortOrder": 6,
       "id": "xsAJv6Qivlj",
       "attributeValues": []
     },
@@ -63765,7 +64084,7 @@
       "optionSet": {
         "id": "ynHtyLDVeJO"
       },
-      "sortOrder": 37,
+      "sortOrder": 38,
       "id": "ZMRxkXvOSHd",
       "attributeValues": []
     },
@@ -63908,7 +64227,7 @@
       "optionSet": {
         "id": "nIhvUns2noK"
       },
-      "sortOrder": 7,
+      "sortOrder": 3,
       "id": "m2snH1DP7ye",
       "attributeValues": []
     },
@@ -64257,7 +64576,7 @@
       "optionSet": {
         "id": "ynHtyLDVeJO"
       },
-      "sortOrder": 39,
+      "sortOrder": 40,
       "id": "e73WCSot5Kz",
       "attributeValues": []
     },
@@ -64489,7 +64808,7 @@
       "optionSet": {
         "id": "Frutvn1xgE2"
       },
-      "sortOrder": 3,
+      "sortOrder": 5,
       "id": "WBEUcfJeq4R",
       "attributeValues": []
     },
@@ -64728,7 +65047,7 @@
       "optionSet": {
         "id": "HB33RvLvVZe"
       },
-      "sortOrder": 11,
+      "sortOrder": 12,
       "id": "LrXCMtamvId",
       "attributeValues": []
     },
@@ -64766,7 +65085,7 @@
       "optionSet": {
         "id": "Frutvn1xgE2"
       },
-      "sortOrder": 5,
+      "sortOrder": 0,
       "id": "tzdyRUafs1l",
       "attributeValues": []
     },
@@ -64858,7 +65177,7 @@
       "optionSet": {
         "id": "HB33RvLvVZe"
       },
-      "sortOrder": 3,
+      "sortOrder": 2,
       "id": "Rjc8Y0QlvuX",
       "attributeValues": []
     },
@@ -65093,7 +65412,7 @@
       "optionSet": {
         "id": "Frutvn1xgE2"
       },
-      "sortOrder": 2,
+      "sortOrder": 4,
       "id": "UqWrGoZYiW1",
       "attributeValues": []
     },
@@ -65127,7 +65446,7 @@
       "optionSet": {
         "id": "ynHtyLDVeJO"
       },
-      "sortOrder": 235,
+      "sortOrder": 236,
       "id": "rFyxYwKsUHn",
       "attributeValues": []
     },
@@ -65208,7 +65527,7 @@
       "optionSet": {
         "id": "Frutvn1xgE2"
       },
-      "sortOrder": 1,
+      "sortOrder": 3,
       "id": "cjJePkkD4h8",
       "attributeValues": []
     },
@@ -65397,7 +65716,7 @@
       "optionSet": {
         "id": "ZH8H5hGkXww"
       },
-      "sortOrder": 0,
+      "sortOrder": 1,
       "id": "o6jrih59gbt",
       "attributeValues": []
     },
@@ -66067,7 +66386,7 @@
       "optionSet": {
         "id": "fKJZ2CiJSBM"
       },
-      "sortOrder": 0,
+      "sortOrder": 2,
       "id": "yEamagZmfQ4",
       "attributeValues": []
     },
@@ -66145,7 +66464,7 @@
       "optionSet": {
         "id": "ap4DkRRjUWi"
       },
-      "sortOrder": 1,
+      "sortOrder": 0,
       "id": "I4tpTPGwr5V",
       "attributeValues": []
     },
@@ -66174,7 +66493,7 @@
       "optionSet": {
         "id": "fKJZ2CiJSBM"
       },
-      "sortOrder": 2,
+      "sortOrder": 1,
       "id": "dd1ExFs9LPG",
       "attributeValues": []
     },
@@ -66500,7 +66819,7 @@
       "optionSet": {
         "id": "ZH8H5hGkXww"
       },
-      "sortOrder": 1,
+      "sortOrder": 0,
       "id": "YWFCDkSCUy7",
       "attributeValues": []
     },
@@ -67142,7 +67461,7 @@
       "optionSet": {
         "id": "nIhvUns2noK"
       },
-      "sortOrder": 1,
+      "sortOrder": 10,
       "id": "Cso1wwHKQud",
       "attributeValues": []
     },
@@ -67272,7 +67591,7 @@
       "optionSet": {
         "id": "HB33RvLvVZe"
       },
-      "sortOrder": 2,
+      "sortOrder": 5,
       "id": "OsACqY1GJzK",
       "attributeValues": []
     },
@@ -67543,7 +67862,7 @@
       "optionSet": {
         "id": "nIhvUns2noK"
       },
-      "sortOrder": 6,
+      "sortOrder": 14,
       "id": "Gt0frdIbqJw",
       "attributeValues": []
     },
@@ -67796,7 +68115,7 @@
       "optionSet": {
         "id": "qLfiOwxhN3w"
       },
-      "sortOrder": 1,
+      "sortOrder": 0,
       "id": "jv0japmja59",
       "attributeValues": []
     },
@@ -67858,7 +68177,7 @@
       "optionSet": {
         "id": "iK4Z97ghd0J"
       },
-      "sortOrder": 2,
+      "sortOrder": 1,
       "id": "ByCTDFCq25s",
       "attributeValues": []
     },
@@ -68616,7 +68935,7 @@
       "optionSet": {
         "id": "FcJkStOMubb"
       },
-      "sortOrder": 1,
+      "sortOrder": 2,
       "id": "EzAevElWUxT",
       "attributeValues": []
     },
@@ -68629,7 +68948,7 @@
       "optionSet": {
         "id": "qLfiOwxhN3w"
       },
-      "sortOrder": 0,
+      "sortOrder": 1,
       "id": "V5bPXPrlC6y",
       "attributeValues": []
     },
@@ -69018,7 +69337,7 @@
       "optionSet": {
         "id": "ynHtyLDVeJO"
       },
-      "sortOrder": 40,
+      "sortOrder": 37,
       "id": "UNQndlLuT6z",
       "attributeValues": []
     },
@@ -69418,8 +69737,8 @@
     {
       "id": "aOpCsTripIn",
       "code": "WITHIN_COUNTRY",
-      "name": "Within Kenya",
-      "sortOrder": 0,
+      "name": "Within country",
+      "sortOrder": 1,
       "created": "2026-04-28T09:29:32.859+0300",
       "lastUpdated": "2026-04-28T09:29:32.859+0300",
       "translations": [],
@@ -69431,8 +69750,8 @@
     {
       "id": "aOpCsTripOu",
       "code": "OUTSIDE_COUNTRY",
-      "name": "Outside Kenya",
-      "sortOrder": 1,
+      "name": "Outside country",
+      "sortOrder": 0,
       "created": "2026-04-28T09:29:32.859+0300",
       "lastUpdated": "2026-04-28T09:29:32.859+0300",
       "translations": [],
@@ -69445,7 +69764,7 @@
       "id": "aOpCsOccOth",
       "code": "OTHER",
       "name": "Other",
-      "sortOrder": 14,
+      "sortOrder": 5,
       "created": "2026-04-28T13:30:00.000",
       "lastUpdated": "2026-04-28T13:30:00.000",
       "translations": [],
@@ -69484,7 +69803,7 @@
       "id": "aOpCsOcc001",
       "code": "STUDENT_SECONDARY",
       "name": "Student (secondary)",
-      "sortOrder": 2,
+      "sortOrder": 11,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69497,7 +69816,7 @@
       "id": "aOpCsOcc002",
       "code": "STUDENT_COLLEGE",
       "name": "Student (college)",
-      "sortOrder": 3,
+      "sortOrder": 9,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69510,7 +69829,7 @@
       "id": "aOpCsOcc003",
       "code": "STUDENT_UNIVERSITY",
       "name": "Student (university)",
-      "sortOrder": 4,
+      "sortOrder": 12,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69523,7 +69842,7 @@
       "id": "aOpCsOcc004",
       "code": "POLICE",
       "name": "Police",
-      "sortOrder": 11,
+      "sortOrder": 6,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69536,7 +69855,7 @@
       "id": "aOpCsOcc005",
       "code": "MILITARY",
       "name": "Military",
-      "sortOrder": 12,
+      "sortOrder": 2,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69549,7 +69868,7 @@
       "id": "aOpCsOcc006",
       "code": "PRISONS_OFFICER",
       "name": "Prisons officer",
-      "sortOrder": 13,
+      "sortOrder": 7,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69562,7 +69881,7 @@
       "id": "aOpCsPoE001",
       "code": "JKIA",
       "name": "Airport: Jomo Kenyatta International (JKIA)",
-      "sortOrder": 0,
+      "sortOrder": 2,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69575,7 +69894,7 @@
       "id": "aOpCsPoE002",
       "code": "MIA",
       "name": "Airport: Mombasa International (MIA)",
-      "sortOrder": 1,
+      "sortOrder": 6,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69588,7 +69907,7 @@
       "id": "aOpCsPoE003",
       "code": "WAP",
       "name": "Airport: Wilson (Nairobi)",
-      "sortOrder": 2,
+      "sortOrder": 8,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69614,7 +69933,7 @@
       "id": "aOpCsPoE005",
       "code": "EIA",
       "name": "Airport: Eldoret International (EIA)",
-      "sortOrder": 4,
+      "sortOrder": 0,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69627,7 +69946,7 @@
       "id": "aOpCsPoE006",
       "code": "WAJIR",
       "name": "Airport: Wajir",
-      "sortOrder": 5,
+      "sortOrder": 7,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69640,7 +69959,7 @@
       "id": "aOpCsPoE007",
       "code": "LOKICHOGIO",
       "name": "Airport: Lokichogio",
-      "sortOrder": 6,
+      "sortOrder": 4,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69653,7 +69972,7 @@
       "id": "aOpCsPoE008",
       "code": "MALINDI_AIR",
       "name": "Airport: Malindi",
-      "sortOrder": 7,
+      "sortOrder": 5,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69666,7 +69985,7 @@
       "id": "aOpCsPoE009",
       "code": "ISIOLO_AIR",
       "name": "Airport: Isiolo",
-      "sortOrder": 8,
+      "sortOrder": 1,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69679,7 +69998,7 @@
       "id": "aOpCsPoE010",
       "code": "LUNGALUNGA",
       "name": "Land border: Lungalunga",
-      "sortOrder": 9,
+      "sortOrder": 17,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69692,7 +70011,7 @@
       "id": "aOpCsPoE011",
       "code": "TAVETA",
       "name": "Land border: Taveta",
-      "sortOrder": 10,
+      "sortOrder": 25,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69705,7 +70024,7 @@
       "id": "aOpCsPoE012",
       "code": "LOITOKTOK",
       "name": "Land border: Loitoktok",
-      "sortOrder": 11,
+      "sortOrder": 16,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69718,7 +70037,7 @@
       "id": "aOpCsPoE013",
       "code": "NAMANGA",
       "name": "Land border: Namanga",
-      "sortOrder": 12,
+      "sortOrder": 23,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69731,7 +70050,7 @@
       "id": "aOpCsPoE014",
       "code": "ISEBANIA",
       "name": "Land border: Isebania",
-      "sortOrder": 13,
+      "sortOrder": 15,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69744,7 +70063,7 @@
       "id": "aOpCsPoE015",
       "code": "MUHURU_BAY",
       "name": "Land border: Muhuru Bay",
-      "sortOrder": 14,
+      "sortOrder": 21,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69757,7 +70076,7 @@
       "id": "aOpCsPoE016",
       "code": "BUSIA",
       "name": "Land border: Busia",
-      "sortOrder": 15,
+      "sortOrder": 14,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69770,7 +70089,7 @@
       "id": "aOpCsPoE017",
       "code": "MALABA",
       "name": "Land border: Malaba",
-      "sortOrder": 16,
+      "sortOrder": 19,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69783,7 +70102,7 @@
       "id": "aOpCsPoE018",
       "code": "LWAKHAKHA",
       "name": "Land border: Lwakhakha",
-      "sortOrder": 17,
+      "sortOrder": 18,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69796,7 +70115,7 @@
       "id": "aOpCsPoE019",
       "code": "SUAM",
       "name": "Land border: Suam",
-      "sortOrder": 18,
+      "sortOrder": 24,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69809,7 +70128,7 @@
       "id": "aOpCsPoE020",
       "code": "NADAPAL",
       "name": "Land border: Nadapal",
-      "sortOrder": 19,
+      "sortOrder": 22,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69835,7 +70154,7 @@
       "id": "aOpCsPoE022",
       "code": "KILINDINI",
       "name": "Seaport: Mombasa Kilindini",
-      "sortOrder": 21,
+      "sortOrder": 32,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69848,7 +70167,7 @@
       "id": "aOpCsPoE023",
       "code": "OLD_PORT",
       "name": "Seaport: Mombasa Old Port",
-      "sortOrder": 22,
+      "sortOrder": 33,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69861,7 +70180,7 @@
       "id": "aOpCsPoE024",
       "code": "LAMU",
       "name": "Seaport: Lamu",
-      "sortOrder": 23,
+      "sortOrder": 30,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69874,7 +70193,7 @@
       "id": "aOpCsPoE025",
       "code": "VANGA",
       "name": "Seaport: Vanga",
-      "sortOrder": 24,
+      "sortOrder": 35,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69887,7 +70206,7 @@
       "id": "aOpCsPoE026",
       "code": "SHIMONI",
       "name": "Seaport: Shimoni",
-      "sortOrder": 25,
+      "sortOrder": 34,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69900,7 +70219,7 @@
       "id": "aOpCsPoE027",
       "code": "MALINDI_PORT",
       "name": "Seaport: Malindi",
-      "sortOrder": 26,
+      "sortOrder": 31,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69913,7 +70232,7 @@
       "id": "aOpCsPoE028",
       "code": "MBITA",
       "name": "Lake pier: Mbita",
-      "sortOrder": 27,
+      "sortOrder": 10,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69926,7 +70245,7 @@
       "id": "aOpCsPoE029",
       "code": "KISUMU_PIER",
       "name": "Lake pier: Kisumu",
-      "sortOrder": 28,
+      "sortOrder": 9,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69939,7 +70258,7 @@
       "id": "aOpCsPoE030",
       "code": "MANDERA",
       "name": "Land border (closed): Mandera",
-      "sortOrder": 29,
+      "sortOrder": 12,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69952,7 +70271,7 @@
       "id": "aOpCsPoE031",
       "code": "LIBOI",
       "name": "Land border (closed): Liboi",
-      "sortOrder": 30,
+      "sortOrder": 11,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69965,7 +70284,7 @@
       "id": "aOpCsPoE032",
       "code": "KIUNGA",
       "name": "Seaport (closed): Kiunga",
-      "sortOrder": 31,
+      "sortOrder": 28,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69978,7 +70297,7 @@
       "id": "aOpCsPoE033",
       "code": "SAND_RIVER",
       "name": "Land border (closed): Sand River Gate",
-      "sortOrder": 32,
+      "sortOrder": 13,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -69991,7 +70310,7 @@
       "id": "aOpCsPoE034",
       "code": "NGOMENI",
       "name": "Seaport (closed): Ngomeni",
-      "sortOrder": 33,
+      "sortOrder": 29,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -70004,7 +70323,7 @@
       "id": "aOpCsPoE035",
       "code": "KILIFI",
       "name": "Seaport (closed): Kilifi",
-      "sortOrder": 34,
+      "sortOrder": 27,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -70017,7 +70336,7 @@
       "id": "aOpCsPoE036",
       "code": "OTHER",
       "name": "Other / unknown",
-      "sortOrder": 35,
+      "sortOrder": 26,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
@@ -70035,7 +70354,7 @@
       "optionSet": {
         "id": "eT25uv9K0uF"
       },
-      "sortOrder": 5,
+      "sortOrder": 15,
       "id": "uLIidDqHVTo",
       "attributeValues": []
     },
@@ -70048,7 +70367,7 @@
       "optionSet": {
         "id": "jZuUL2aPXPb"
       },
-      "sortOrder": 1,
+      "sortOrder": 2,
       "id": "hWPguDwdQcF",
       "attributeValues": []
     },
@@ -70061,7 +70380,7 @@
       "optionSet": {
         "id": "ycQUNIl2hZ2"
       },
-      "sortOrder": 3,
+      "sortOrder": 4,
       "id": "QZ9C1dvUzVJ",
       "attributeValues": []
     },
@@ -70125,7 +70444,7 @@
       "optionSet": {
         "id": "ycQUNIl2hZ2"
       },
-      "sortOrder": 4,
+      "sortOrder": 3,
       "id": "jO5h7Gc2VjR",
       "attributeValues": []
     },
@@ -70144,7 +70463,7 @@
       "optionSet": {
         "id": "eT25uv9K0uF"
       },
-      "sortOrder": 0,
+      "sortOrder": 1,
       "id": "gZFnennUzZe",
       "attributeValues": []
     },
@@ -70183,7 +70502,7 @@
       "optionSet": {
         "id": "x6b4kqAysxP"
       },
-      "sortOrder": 2,
+      "sortOrder": 1,
       "id": "mB5zsxp4YlM",
       "attributeValues": []
     },
@@ -70196,7 +70515,7 @@
       "optionSet": {
         "id": "jZuUL2aPXPb"
       },
-      "sortOrder": 0,
+      "sortOrder": 1,
       "id": "Z3hJ8n6g3or",
       "attributeValues": []
     },
@@ -70215,7 +70534,7 @@
       "optionSet": {
         "id": "m7sWZf96Ije"
       },
-      "sortOrder": 2,
+      "sortOrder": 5,
       "id": "QLsmQh99HWU",
       "attributeValues": []
     },
@@ -70244,7 +70563,7 @@
       "optionSet": {
         "id": "sWnrtdZ3CcC"
       },
-      "sortOrder": 0,
+      "sortOrder": 1,
       "id": "PrZySbbtWG2",
       "attributeValues": []
     },
@@ -70257,7 +70576,7 @@
       "optionSet": {
         "id": "eT25uv9K0uF"
       },
-      "sortOrder": 3,
+      "sortOrder": 9,
       "id": "JtbaEN86ozX",
       "attributeValues": []
     },
@@ -70286,7 +70605,7 @@
       "optionSet": {
         "id": "eT25uv9K0uF"
       },
-      "sortOrder": 6,
+      "sortOrder": 8,
       "id": "WFwqQBEyGIU",
       "attributeValues": []
     },
@@ -70299,7 +70618,7 @@
       "optionSet": {
         "id": "eT25uv9K0uF"
       },
-      "sortOrder": 4,
+      "sortOrder": 12,
       "id": "vh5PrfLgR2Z",
       "attributeValues": []
     },
@@ -70312,7 +70631,7 @@
       "optionSet": {
         "id": "m7sWZf96Ije"
       },
-      "sortOrder": 1,
+      "sortOrder": 7,
       "id": "K693zzQDUbz",
       "attributeValues": []
     },
@@ -70341,7 +70660,7 @@
       "optionSet": {
         "id": "sWnrtdZ3CcC"
       },
-      "sortOrder": 1,
+      "sortOrder": 2,
       "id": "nvdkBMO8zkj",
       "attributeValues": []
     },
@@ -70365,7 +70684,7 @@
       "optionSet": {
         "id": "x6b4kqAysxP"
       },
-      "sortOrder": 0,
+      "sortOrder": 2,
       "id": "MyWspCTrdMR",
       "attributeValues": []
     },
@@ -70425,7 +70744,7 @@
       "optionSet": {
         "id": "NIFdSGgVKsO"
       },
-      "sortOrder": 1,
+      "sortOrder": 2,
       "id": "SVUSI9YfLO1",
       "attributeValues": []
     },
@@ -70438,7 +70757,7 @@
       "optionSet": {
         "id": "NIFdSGgVKsO"
       },
-      "sortOrder": 2,
+      "sortOrder": 1,
       "id": "wQBk5gjWnuZ",
       "attributeValues": []
     },
@@ -70451,7 +70770,7 @@
       "optionSet": {
         "id": "eT25uv9K0uF"
       },
-      "sortOrder": 1,
+      "sortOrder": 3,
       "id": "cddGs497JF8",
       "attributeValues": []
     },
@@ -70495,7 +70814,7 @@
       "optionSet": {
         "id": "x6b4kqAysxP"
       },
-      "sortOrder": 1,
+      "sortOrder": 0,
       "id": "A0HIqi0r9kl",
       "attributeValues": []
     },
@@ -70508,7 +70827,7 @@
       "optionSet": {
         "id": "m7sWZf96Ije"
       },
-      "sortOrder": 0,
+      "sortOrder": 4,
       "id": "sjdkJtfkSHm",
       "attributeValues": []
     },
@@ -70553,7 +70872,7 @@
       "optionSet": {
         "id": "eT25uv9K0uF"
       },
-      "sortOrder": 2,
+      "sortOrder": 7,
       "id": "pnP04RgEktl",
       "attributeValues": []
     },
@@ -70587,7 +70906,7 @@
       "id": "aOpFcRsn003",
       "code": "UPSURGE",
       "name": "Upsurge in cases",
-      "sortOrder": 2,
+      "sortOrder": 4,
       "created": "2026-04-28T14:30:00.000",
       "lastUpdated": "2026-04-28T14:30:00.000",
       "translations": [],
@@ -70600,7 +70919,7 @@
       "id": "aOpFcRsn004",
       "code": "NOVEL_SPECIES",
       "name": "Novel malaria species detected",
-      "sortOrder": 3,
+      "sortOrder": 2,
       "created": "2026-04-28T14:30:00.000",
       "lastUpdated": "2026-04-28T14:30:00.000",
       "translations": [],
@@ -70613,7 +70932,7 @@
       "id": "aOpFcRsn005",
       "code": "OTHER",
       "name": "Other",
-      "sortOrder": 4,
+      "sortOrder": 3,
       "created": "2026-04-28T14:30:00.000",
       "lastUpdated": "2026-04-28T14:30:00.000",
       "translations": [],
@@ -70626,7 +70945,7 @@
       "id": "aOpFcGeo001",
       "code": "LAKESHORE",
       "name": "Lakeshore / lake basin",
-      "sortOrder": 3,
+      "sortOrder": 6,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70639,7 +70958,7 @@
       "id": "aOpFcGeo002",
       "code": "COASTAL",
       "name": "Coastal lowland",
-      "sortOrder": 4,
+      "sortOrder": 1,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70652,7 +70971,7 @@
       "id": "aOpFcGeo003",
       "code": "HIGHLAND",
       "name": "Highland",
-      "sortOrder": 5,
+      "sortOrder": 3,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70665,7 +70984,7 @@
       "id": "aOpFcGeo004",
       "code": "ARID_SEMIARID",
       "name": "Arid / semi-arid",
-      "sortOrder": 6,
+      "sortOrder": 0,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70678,7 +70997,7 @@
       "id": "aOpFcGeo005",
       "code": "RIVER_VALLEY",
       "name": "River valley / floodplain",
-      "sortOrder": 7,
+      "sortOrder": 8,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70691,7 +71010,7 @@
       "id": "aOpFcGeo006",
       "code": "URBAN",
       "name": "Urban",
-      "sortOrder": 8,
+      "sortOrder": 10,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70704,7 +71023,7 @@
       "id": "aOpFcGeo007",
       "code": "FOREST",
       "name": "Forest / woodland",
-      "sortOrder": 9,
+      "sortOrder": 2,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70717,7 +71036,7 @@
       "id": "aOpFcBitBth",
       "code": "BOTH",
       "name": "Both indoor and outdoor",
-      "sortOrder": 2,
+      "sortOrder": 0,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70730,7 +71049,7 @@
       "id": "aOpFcRstBth",
       "code": "BOTH",
       "name": "Both indoor and outdoor",
-      "sortOrder": 2,
+      "sortOrder": 0,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70743,7 +71062,7 @@
       "id": "aOpFcIn0001",
       "code": "PERMETHRIN",
       "name": "Permethrin",
-      "sortOrder": 7,
+      "sortOrder": 14,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70756,7 +71075,7 @@
       "id": "aOpFcIn0002",
       "code": "ALPHA_CYPERMETHRIN",
       "name": "Alpha-cypermethrin",
-      "sortOrder": 8,
+      "sortOrder": 0,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70769,7 +71088,7 @@
       "id": "aOpFcIn0003",
       "code": "LAMBDA_CYHALOTHRIN",
       "name": "Lambda-cyhalothrin",
-      "sortOrder": 9,
+      "sortOrder": 11,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70782,7 +71101,7 @@
       "id": "aOpFcIn0004",
       "code": "CLOTHIANIDIN",
       "name": "Clothianidin",
-      "sortOrder": 10,
+      "sortOrder": 5,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70795,7 +71114,7 @@
       "id": "aOpFcIn0005",
       "code": "CHLORFENAPYR",
       "name": "Chlorfenapyr",
-      "sortOrder": 11,
+      "sortOrder": 4,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70808,7 +71127,7 @@
       "id": "aOpFcIn0006",
       "code": "PBO_SYNERGIST",
       "name": "PBO synergist",
-      "sortOrder": 12,
+      "sortOrder": 13,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70821,7 +71140,7 @@
       "id": "aOpFcVS0001",
       "code": "AN_GAMBIAE_SS",
       "name": "Anopheles gambiae s.s.",
-      "sortOrder": 0,
+      "sortOrder": 10,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70834,7 +71153,7 @@
       "id": "aOpFcVS0002",
       "code": "AN_ARABIENSIS",
       "name": "Anopheles arabiensis",
-      "sortOrder": 1,
+      "sortOrder": 4,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70847,7 +71166,7 @@
       "id": "aOpFcVS0003",
       "code": "AN_FUNESTUS",
       "name": "Anopheles funestus",
-      "sortOrder": 2,
+      "sortOrder": 7,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70860,7 +71179,7 @@
       "id": "aOpFcVS0004",
       "code": "AN_MERUS",
       "name": "Anopheles merus",
-      "sortOrder": 3,
+      "sortOrder": 12,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70873,7 +71192,7 @@
       "id": "aOpFcVS0005",
       "code": "AN_COUSTANI",
       "name": "Anopheles coustani",
-      "sortOrder": 4,
+      "sortOrder": 6,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70886,7 +71205,7 @@
       "id": "aOpFcVS0006",
       "code": "AN_PHAROENSIS",
       "name": "Anopheles pharoensis",
-      "sortOrder": 5,
+      "sortOrder": 14,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70899,7 +71218,7 @@
       "id": "aOpFcVS0007",
       "code": "AN_STEPHENSI",
       "name": "Anopheles stephensi (invasive)",
-      "sortOrder": 6,
+      "sortOrder": 16,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70912,7 +71231,7 @@
       "id": "aOpFcVS0008",
       "code": "AN_OTHER",
       "name": "Other Anopheles species",
-      "sortOrder": 7,
+      "sortOrder": 22,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70925,7 +71244,7 @@
       "id": "aOpFcVS0009",
       "code": "NOT_IDENTIFIED",
       "name": "Not identified",
-      "sortOrder": 8,
+      "sortOrder": 21,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70938,7 +71257,7 @@
       "id": "aOpFcVS0010",
       "code": "SPECIES_COMPLEX",
       "name": "Species complex (subspecies undetermined)",
-      "sortOrder": 9,
+      "sortOrder": 23,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70951,7 +71270,7 @@
       "id": "aOpFcIC0001",
       "code": "PYRETHROID",
       "name": "Pyrethroid",
-      "sortOrder": 0,
+      "sortOrder": 6,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70964,7 +71283,7 @@
       "id": "aOpFcIC0002",
       "code": "CARBAMATE",
       "name": "Carbamate",
-      "sortOrder": 1,
+      "sortOrder": 0,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -70977,7 +71296,7 @@
       "id": "aOpFcIC0003",
       "code": "ORGANOPHOSPHATE",
       "name": "Organophosphate",
-      "sortOrder": 2,
+      "sortOrder": 4,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -71003,7 +71322,7 @@
       "id": "aOpFcIC0005",
       "code": "NEONICOTINOID",
       "name": "Neonicotinoid",
-      "sortOrder": 4,
+      "sortOrder": 2,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -71016,7 +71335,7 @@
       "id": "aOpFcIC0006",
       "code": "PYRROLE",
       "name": "Pyrrole",
-      "sortOrder": 5,
+      "sortOrder": 7,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -71029,7 +71348,7 @@
       "id": "aOpFcIC0007",
       "code": "OTHER",
       "name": "Other",
-      "sortOrder": 6,
+      "sortOrder": 5,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -71042,7 +71361,7 @@
       "id": "aOpFcRS0001",
       "code": "SUSCEPTIBLE",
       "name": "Susceptible",
-      "sortOrder": 0,
+      "sortOrder": 3,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -71081,7 +71400,7 @@
       "id": "aOpFcRS0004",
       "code": "NOT_TESTED",
       "name": "Not tested",
-      "sortOrder": 3,
+      "sortOrder": 0,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -71094,7 +71413,7 @@
       "id": "aOpFcSM0001",
       "code": "WHO_TUBE_TEST",
       "name": "WHO tube test",
-      "sortOrder": 0,
+      "sortOrder": 8,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -71107,7 +71426,7 @@
       "id": "aOpFcSM0002",
       "code": "CDC_BOTTLE_BIOASSAY",
       "name": "CDC bottle bioassay",
-      "sortOrder": 1,
+      "sortOrder": 0,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -71120,7 +71439,7 @@
       "id": "aOpFcSM0003",
       "code": "INTENSITY_ASSAY",
       "name": "Intensity assay",
-      "sortOrder": 2,
+      "sortOrder": 3,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -71133,7 +71452,7 @@
       "id": "aOpFcSM0004",
       "code": "SYNERGIST_ASSAY",
       "name": "Synergist (PBO) assay",
-      "sortOrder": 3,
+      "sortOrder": 7,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -71146,7 +71465,7 @@
       "id": "aOpFcSM0005",
       "code": "HUMAN_LANDING_CATCH",
       "name": "Human landing catch",
-      "sortOrder": 4,
+      "sortOrder": 2,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -71159,7 +71478,7 @@
       "id": "aOpFcSM0006",
       "code": "CDC_LIGHT_TRAP",
       "name": "CDC light trap",
-      "sortOrder": 5,
+      "sortOrder": 1,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -71185,7 +71504,7 @@
       "id": "aOpFcSM0008",
       "code": "LARVAL_SURVEY",
       "name": "Larval survey",
-      "sortOrder": 7,
+      "sortOrder": 4,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -71198,7 +71517,7 @@
       "id": "aOpFcSM0009",
       "code": "OTHER",
       "name": "Other",
-      "sortOrder": 8,
+      "sortOrder": 5,
       "created": "2026-04-29T10:00:00.000",
       "lastUpdated": "2026-04-29T10:00:00.000",
       "translations": [],
@@ -71211,13 +71530,260 @@
       "id": "aOpFcGeo008",
       "code": "SWAMP",
       "name": "Swamp / wetland",
-      "sortOrder": 10,
+      "sortOrder": 9,
       "created": "2026-04-29T11:00:00.000",
       "lastUpdated": "2026-04-29T11:00:00.000",
       "translations": [],
       "optionSet": {
         "id": "m7sWZf96Ije"
       },
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFiActel0",
+      "code": "ACTELLIC_300CS",
+      "name": "Pirimiphos-methyl CS (Actellic 300CS)",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "eT25uv9K0uF"
+      },
+      "sortOrder": 16,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFiVect00",
+      "code": "VECTRON_T500",
+      "name": "Broflanilide (VECTRON T500)",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "eT25uv9K0uF"
+      },
+      "sortOrder": 2,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFiSumi00",
+      "code": "SUMISHIELD_50WG",
+      "name": "Clothianidin (SumiShield 50WG)",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "eT25uv9K0uF"
+      },
+      "sortOrder": 6,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFiFlud00",
+      "code": "FLUDORA_FUSION",
+      "name": "Fludora Fusion (Clothianidin + Deltamethrin)",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "eT25uv9K0uF"
+      },
+      "sortOrder": 10,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFcMetaD0",
+      "code": "META_DIAMIDE",
+      "name": "Meta-diamide",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "aOsFcInsCls"
+      },
+      "sortOrder": 1,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFvAnFunL",
+      "code": "AN_FUNESTUS_SL",
+      "name": "Anopheles funestus s.l.",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "aOsFcVecSp1"
+      },
+      "sortOrder": 8,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFvAnGamL",
+      "code": "AN_GAMBIAE_SL",
+      "name": "Anopheles gambiae s.l.",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "aOsFcVecSp1"
+      },
+      "sortOrder": 9,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFvAnColu",
+      "code": "AN_COLUZZII",
+      "name": "Anopheles coluzzii (invasive)",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "aOsFcVecSp1"
+      },
+      "sortOrder": 5,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFvAnPare",
+      "code": "AN_PARENSIS",
+      "name": "Anopheles parensis",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "aOsFcVecSp1"
+      },
+      "sortOrder": 13,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFvAnLees",
+      "code": "AN_LEESONI",
+      "name": "Anopheles leesoni",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "aOsFcVecSp1"
+      },
+      "sortOrder": 11,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFvAnRivu",
+      "code": "AN_RIVULORUM",
+      "name": "Anopheles rivulorum",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "aOsFcVecSp1"
+      },
+      "sortOrder": 15,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFvAeAegy",
+      "code": "AE_AEGYPTI",
+      "name": "Aedes aegypti",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "aOsFcVecSp1"
+      },
+      "sortOrder": 0,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFvAeAlbo",
+      "code": "AE_ALBOPICTUS",
+      "name": "Aedes albopictus",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "aOsFcVecSp1"
+      },
+      "sortOrder": 1,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFvAeMcin",
+      "code": "AE_MCINTOSHI",
+      "name": "Aedes mcintoshi",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "aOsFcVecSp1"
+      },
+      "sortOrder": 2,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFvAeVitt",
+      "code": "AE_VITTATUS",
+      "name": "Aedes vittatus",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "aOsFcVecSp1"
+      },
+      "sortOrder": 3,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFvCxQuin",
+      "code": "CX_QUINQUEFASCIATUS",
+      "name": "Culex quinquefasciatus",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "aOsFcVecSp1"
+      },
+      "sortOrder": 18,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFvCxVans",
+      "code": "CX_VANSOMERENI",
+      "name": "Culex vansomereni",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "aOsFcVecSp1"
+      },
+      "sortOrder": 19,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFvCxMode",
+      "code": "CX_MODESTUS",
+      "name": "Culex modestus",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "aOsFcVecSp1"
+      },
+      "sortOrder": 17,
+      "attributeValues": []
+    },
+    {
+      "id": "aOpFvMaAfri",
+      "code": "MA_AFRICANA",
+      "name": "Mansonia africana",
+      "created": "2026-05-10T00:00:00.000",
+      "lastUpdated": "2026-05-10T00:00:00.000",
+      "translations": [],
+      "optionSet": {
+        "id": "aOsFcVecSp1"
+      },
+      "sortOrder": 20,
       "attributeValues": []
     }
   ],
